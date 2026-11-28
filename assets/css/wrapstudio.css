@@ -1,0 +1,93 @@
+/* ==========================================================================
+   ARGENTUM — Wrap Studio module (assets/js/wrapstudio.js)
+   ========================================================================== */
+.ws { --ws-c: #8a8d8f; position: relative; display: grid; gap: 14px; }
+
+/* stage: the real photo, lit like a studio bay */
+.ws__stage {
+  position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius-lg); overflow: hidden;
+  background: radial-gradient(120% 90% at 50% 0%, #2a2a2a 0%, #0b0b0b 70%);
+  border: 1px solid var(--line); isolation: isolate; touch-action: pan-y;
+}
+.ws--compact .ws__stage { aspect-ratio: 16 / 10; }
+@media (max-width: 760px) { .ws__stage { aspect-ratio: 4 / 3; } }
+.ws__cv { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ws__stage::before { /* soft studio vignette + floor fade */
+  content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: radial-gradient(130% 100% at 50% 45%, transparent 55%, rgba(0,0,0,.42) 100%), linear-gradient(180deg, rgba(0,0,0,.28) 0%, transparent 22%, transparent 78%, rgba(0,0,0,.35) 100%);
+}
+.ws__stage::after { /* pointer light: a slow specular glint that follows the cursor */
+  content: ''; position: absolute; inset: 0; z-index: 2; pointer-events: none; mix-blend-mode: soft-light; opacity: 0; transition: opacity .6s var(--ease);
+  background: radial-gradient(28% 40% at var(--mx, 50%) var(--my, 40%), rgba(255,255,255,.55), transparent 70%);
+}
+.ws__stage:hover::after { opacity: 1; }
+.ws__load { position: absolute; inset: 0; z-index: 3; display: grid; place-items: center; opacity: 0; transition: opacity .4s; pointer-events: none; }
+.ws__load i { width: 46px; height: 46px; border-radius: 50%; border: 2px solid rgba(255,255,255,.2); border-top-color: var(--orange); animation: wsspin 1s linear infinite; }
+.ws__stage.is-loading .ws__load { opacity: 1; }
+@keyframes wsspin { to { transform: rotate(360deg); } }
+
+.ws__meta { position: absolute; z-index: 4; left: 16px; top: 16px; right: 16px; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; pointer-events: none; }
+.ws__tag, .ws__car { display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 999px; background: rgba(10,10,10,.62); color: #fff; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+.ws__car { color: rgba(255,255,255,.82); letter-spacing: .12em; }
+.ws__orig { position: absolute; z-index: 4; right: 16px; bottom: 16px; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border-radius: 999px; background: rgba(10,10,10,.62); color: #fff; border: 1px solid rgba(255,255,255,.18); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; user-select: none; -webkit-user-select: none; touch-action: none; transition: border-color .3s, background .3s; }
+.ws__orig svg { width: 16px; height: 16px; }
+.ws__orig:hover, .ws__orig[aria-pressed="true"] { border-color: var(--orange); }
+.ws__orig[aria-pressed="true"] { background: var(--orange); }
+.ws__readout { position: absolute; z-index: 4; left: 16px; bottom: 16px; display: grid; gap: 2px; padding: 10px 14px 10px 40px; border-radius: 14px; background: rgba(10,10,10,.62); color: #fff; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); pointer-events: none; }
+.ws__readout::before { content: ''; position: absolute; left: 14px; top: 50%; width: 16px; height: 16px; margin-top: -8px; border-radius: 50%; background: var(--ws-c); box-shadow: 0 0 0 2px rgba(255,255,255,.25); transition: background .6s var(--ease); }
+.ws__rc { font-family: var(--font-display); font-size: 16px; font-weight: 300; letter-spacing: -.01em; }
+.ws__rf { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.72); }
+.ws__note { position: absolute; z-index: 4; left: 50%; top: 50%; transform: translate(-50%, -50%) scale(.96); max-width: min(420px, 80%); padding: 14px 18px; border-radius: 14px; background: rgba(10,10,10,.74); color: #fff; font-size: 14px; line-height: 1.45; text-align: center; backdrop-filter: blur(10px); opacity: 0; pointer-events: none; transition: opacity .4s, transform .5s var(--ease); }
+.ws__note.is-on { opacity: 1; transform: translate(-50%, -50%); }
+@media (max-width: 560px) { .ws__car { display: none; } .ws__readout { padding: 8px 12px 8px 36px; } .ws__rc { font-size: 14px; } .ws__orig span { display: none; } .ws__orig { width: 40px; padding: 0; justify-content: center; } }
+
+/* dock: tray + bottom control bar (FINISH · COLOUR · COVERAGE · VIEW · GET QUOTE) */
+.ws__dock { position: relative; display: grid; gap: 10px; }
+.ws__tray { min-height: 96px; padding: 14px; border-radius: var(--radius-lg); background: var(--card); border: 1px solid var(--line); overflow-x: auto; scrollbar-width: thin; animation: tin .45s var(--ease); }
+.ws__sw { display: flex; gap: 8px; min-width: max-content; }
+.ws__swatch { display: grid; justify-items: center; gap: 8px; width: 92px; padding: 10px 6px; border-radius: 12px; border: 1px solid transparent; color: var(--text); font-size: 12px; line-height: 1.25; text-align: center; transition: border-color .3s, color .3s, background .3s; }
+.ws__swatch i { width: 44px; height: 44px; border-radius: 50%; background: radial-gradient(circle at 32% 28%, rgba(255,255,255,.55), transparent 42%), var(--c); box-shadow: inset 0 -6px 12px rgba(0,0,0,.35), 0 0 0 1px var(--line-2); transition: transform .4s var(--ease), box-shadow .3s; }
+.ws__swatch:hover i { transform: scale(1.08); }
+.ws__swatch[aria-pressed="true"] { color: var(--head); border-color: var(--line-2); background: var(--panel); }
+.ws__swatch[aria-pressed="true"] i { box-shadow: inset 0 -6px 12px rgba(0,0,0,.35), 0 0 0 2px var(--bg), 0 0 0 4px var(--orange); }
+.ws__opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; min-width: min(100%, 520px); }
+.ws__opt { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 12px; align-items: center; text-align: left; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); color: var(--head); transition: border-color .3s, background .3s; }
+.ws__opt > i, .ws__opt > img { grid-row: span 2; }
+.ws__opt b { font-family: var(--font-display); font-weight: 300; font-size: 16px; letter-spacing: -.01em; }
+.ws__opt small { font-size: 12px; color: var(--muted); }
+.ws__opt:hover { border-color: var(--line-2); }
+.ws__opt[aria-pressed="true"] { border-color: var(--orange); background: var(--orange-soft); }
+.ws__opt--view img { width: 56px; height: 42px; object-fit: cover; border-radius: 8px; }
+.ws__fin { width: 38px; height: 38px; border-radius: 50%; background: var(--ws-c); position: relative; overflow: hidden; box-shadow: 0 0 0 1px var(--line-2); }
+.ws__fin--gloss { background: radial-gradient(circle at 30% 25%, #fff 0, rgba(255,255,255,.8) 10%, transparent 34%), linear-gradient(160deg, transparent 50%, rgba(0,0,0,.45)), var(--ws-c); }
+.ws__fin--satin { background: radial-gradient(circle at 34% 30%, rgba(255,255,255,.45), transparent 55%), linear-gradient(160deg, transparent 45%, rgba(0,0,0,.35)), var(--ws-c); }
+.ws__fin--matte { background: linear-gradient(160deg, rgba(255,255,255,.12), rgba(0,0,0,.18)), var(--ws-c); }
+.ws__cov { width: 44px; height: 26px; border-radius: 6px; background: linear-gradient(90deg, var(--orange) var(--cv, 30%), var(--line-2) 0); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 26'%3E%3Cpath d='M2 18l4-7c1-2 2-3 5-3h4l5-5h10l6 5h3c2 0 3 1 3 3v7z' fill='%23000'/%3E%3Ccircle cx='11' cy='20' r='4'/%3E%3Ccircle cx='33' cy='20' r='4'/%3E%3C/svg%3E") center/contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 26'%3E%3Cpath d='M2 18l4-7c1-2 2-3 5-3h4l5-5h10l6 5h3c2 0 3 1 3 3v7z' fill='%23000'/%3E%3Ccircle cx='11' cy='20' r='4'/%3E%3Ccircle cx='33' cy='20' r='4'/%3E%3C/svg%3E") center/contain no-repeat; transform: scaleX(-1); }
+.ws__cov--quarter-front { --cv: 22%; } .ws__cov--full-front { --cv: 42%; } .ws__cov--full-body { --cv: 100%; }
+
+.ws__bar { display: grid; grid-template-columns: repeat(var(--cells, 4), minmax(0, 1fr)) auto; align-items: stretch; border-radius: 999px; background: var(--glass); border: 1px solid var(--line-2); backdrop-filter: blur(18px) saturate(1.3); -webkit-backdrop-filter: blur(18px) saturate(1.3); padding: 6px; gap: 4px; }
+.ws--compact .ws__bar { --cells: 2; }
+.ws__cell { display: flex; align-items: center; gap: 12px; padding: 8px 16px; border-radius: 999px; text-align: left; color: var(--head); min-width: 0; transition: background .3s; }
+.ws__cell:hover { background: var(--panel); }
+.ws__cell.is-on { background: var(--head); color: var(--invert); }
+.ws__cell.is-on small { color: inherit; opacity: .65; }
+.ws__ico { width: 34px; height: 34px; flex: 0 0 34px; border-radius: 50%; display: grid; place-items: center; border: 1px solid currentColor; opacity: .7; }
+.ws__ico svg { width: 18px; height: 18px; }
+.ws__ct { display: grid; min-width: 0; }
+.ws__ct small { font-size: 10px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+.ws__ct b { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ws__quote { --h: auto; min-height: 50px; }
+.ws__price { margin: 0; font-size: 14px; color: var(--text); text-align: center; }
+.ws__price b { color: var(--head); font-weight: 600; }
+@media (max-width: 900px) {
+  .ws__bar { grid-template-columns: repeat(var(--cells, 4), minmax(0, 1fr)); border-radius: 22px; }
+  .ws__quote { grid-column: 1 / -1; }
+  .ws__cell { flex-direction: column; gap: 4px; padding: 8px 4px; border-radius: 16px; text-align: center; }
+  .ws__ico { width: 28px; height: 28px; flex-basis: 28px; }
+  .ws__ct b { font-size: 12px; }
+  .ws__ct small { font-size: 9px; letter-spacing: .16em; }
+}
+@media (max-width: 420px) { .ws__ct b { display: none; } }
+@media (prefers-reduced-motion: reduce) { .ws__tray { animation: none; } .ws__load i { animation: none; } }
+
+.ws, .ws__dock { grid-template-columns: minmax(0, 1fr); } .ws > *, .ws__dock > * { min-width: 0; max-width: 100%; }

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gallery — PPF, Ceramic Coating &amp; Wrap Finishes Mood Board | Durban | Argentum Bespoke Motorworks</title>
+  <meta name="description" content="A mood board of the finishes Argentum Bespoke Motorworks creates in Durban: paint protection film, ceramic coatings, wraps, detailing and interiors. Illustrative photography, filterable by finish.">
+  <meta name="theme-color" content="#050505">
+  <link rel="icon" href="assets/brand/favicon.png">
+  <meta property="og:title" content="Gallery — Argentum Bespoke Motorworks">
+  <meta property="og:image" content="assets/photo/porsche-tail.jpg">
+  <script>try{var t=localStorage.getItem('ag.theme.v2')||'light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..800&family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css?v=1795897299">
+  <link rel="stylesheet" href="assets/css/pages-b.css?v=1795880252">
+  <link rel="stylesheet" href="assets/css/v2-inner.css?v=1795880252">
+  <style>
+    .g-hero { padding: calc(var(--header-h) + var(--bar-h) + clamp(40px, 7vw, 100px)) 0 clamp(28px, 4vw, 48px); }
+    .g-hero__row { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: end; }
+    .g-hero h1 { font-size: clamp(56px, 11vw, 190px); line-height: .84; letter-spacing: -.06em; }
+    .g-hero__n { font-family: var(--font-display); font-weight: 300; font-size: clamp(64px, 9vw, 150px); line-height: .8; letter-spacing: -.06em; color: transparent; -webkit-text-stroke: 1px var(--line-2); font-variant-numeric: tabular-nums; text-align: right; }
+    .g-hero__n small { display: block; -webkit-text-stroke: 0; color: var(--muted); font-family: var(--font-body); font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; margin-top: 14px; }
+    @media (max-width: 700px) { .g-hero__row { grid-template-columns: 1fr; } .g-hero__n { text-align: left; } }
+
+    /* Filter tabs — floating glass pill */
+    .gtabs { position: sticky; top: 84px; z-index: 20; display: flex; justify-content: center; padding: 18px 12px 0; pointer-events: none; transition: top .5s var(--ease); }
+    .gtabs.is-up { top: 12px; }
+    .gtabs__in { pointer-events: auto; display: flex; gap: 2px; padding: 5px; border-radius: 999px; overflow-x: auto; scrollbar-width: none; max-width: 100%;
+      background: var(--glass-bg); border: 1px solid var(--glass-brd); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: var(--glass-hi), var(--glass-shadow); }
+    .gtabs__in::-webkit-scrollbar { display: none; }
+    .gtab { position: relative; height: 44px; padding: 0 16px; border-radius: 999px; font-size: 13px; font-weight: 500; color: var(--text); white-space: nowrap; transition: color .3s, background .3s; display: inline-flex; align-items: center; }
+    .gtab sup { font-size: 10px; font-weight: 600; letter-spacing: .06em; color: var(--muted); margin-left: 5px; vertical-align: super; }
+    .gtab:hover { color: var(--head); }
+    .gtab[aria-selected="true"] { color: var(--invert, #0a0a0a); background: var(--head); }
+    .gtab[aria-selected="true"] sup { color: var(--orange); }
+    @media (max-width: 760px) { .gtabs { top: 76px; justify-content: flex-start; } .gtab { padding: 0 13px; } }
+
+    /* Masonry */
+    .wall { columns: 4 260px; column-gap: 12px; padding-block: 28px clamp(60px, 8vw, 120px); }
+    .g-vh + .gtabs { margin-top: 0; }
+    .tile { break-inside: avoid; margin: 0 0 12px; position: relative; display: block; width: 100%; border-radius: 22px; overflow: hidden; background: var(--panel); transition: opacity .45s var(--ease), transform .6s var(--ease); }
+    .tile img { width: 100%; height: auto; transition: transform 1.2s var(--ease), filter .5s; }
+    .tile.sq img { aspect-ratio: 1; object-fit: cover; }
+    .tile:hover img, .tile:focus-visible img { transform: scale(1.05); }
+    .tile__cap { position: absolute; inset: auto 0 0 0; padding: 40px 16px 14px; display: flex; justify-content: space-between; gap: 8px; align-items: flex-end; color: #fff; background: linear-gradient(180deg, transparent, rgba(0,0,0,.75)); opacity: 0; transform: translateY(8px); transition: opacity .4s, transform .5s var(--ease); text-align: left; font-size: 13px; line-height: 1.35; }
+    .tile:hover .tile__cap, .tile:focus-visible .tile__cap { opacity: 1; transform: none; }
+    .tile__cap b { font-size: 10px; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: var(--orange); white-space: nowrap; }
+    .tile__no { position: absolute; top: 12px; left: 12px; font-size: 11px; font-weight: 600; letter-spacing: .14em; color: #fff; background: linear-gradient(135deg, rgba(255,255,255,.18), rgba(255,255,255,.05)); border: 1px solid rgba(255,255,255,.2); border-radius: 999px; padding: 4px 10px; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+    .tile.is-off { opacity: 0; transform: scale(.96); }
+    .tile.is-gone { display: none; }
+    @media (hover: none) { .tile__cap { opacity: 1; transform: none; background: linear-gradient(180deg, transparent, rgba(0,0,0,.6)); } .tile__cap span { display: none; } }
+
+    .g-empty { display: none; margin: 28px 0 120px; }
+    .g-empty.is-on { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; text-align: left; }
+    @media (max-width: 700px) { .g-empty.is-on { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body data-page="gallery">
+  <main id="main">
+    <section class="vh vh--short g-vh" aria-labelledby="gH">
+      <div class="vh__frame">
+        <img class="vh__img vh__img--dark" src="assets/photo/hero-2.jpg" alt="A red sports car lit by a single red light panel in a black studio" fetchpriority="high">
+        <div class="vh__veil"></div><div class="vh__light"></div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a>/<span>Gallery</span></nav>
+        <span class="label"><span class="n">—</span> / Gallery</span>
+        <h1 class="vh__title" id="gH" data-split>The mood <span class="serif-o">board.</span></h1>
+        <div class="vh__row">
+          <p class="vh__lead">A mood board of the finishes we create: film, glass, colour and the details in between. These are licensed photographs chosen for the look, not photos of client cars. Tap any image to view it full screen.</p>
+          <div class="vh__pills"><span class="gtag"><i></i><b id="gN">00</b>&nbsp;images</span><span class="gtag">Illustrative photography</span></div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="gtabs" id="gtabs" aria-label="Filter by finish">
+      <div class="wrap gtabs__in" role="tablist" id="gTabs"></div>
+    </nav>
+
+    <section class="wrap" aria-live="polite">
+      <h2 class="sr-only" id="gTitle">All images</h2>
+      <div class="wall" id="wall"></div>
+      <div class="empty g-empty" id="gEmpty">
+        <div><p class="h3 head mb-2">Nothing under this filter yet.</p><p class="mb-0">Try another finish, or follow the latest real builds as they happen on Instagram.</p></div>
+        <div class="row"><a class="btn btn--primary" href="wrap-studio.html">Open Wrap Studio</a><a class="btn" href="https://www.instagram.com/argentum_za/" target="_blank" rel="noopener">@argentum_za</a></div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <span class="glowline"></span>
+      <div class="wrap cta-band__in">
+        <h2 class="h1" style="max-width:14ch" data-split>Ready to give your vehicle some <span class="serif-o">love?</span></h2>
+        <div class="row"><a class="btn btn--lg btn--primary magnetic" href="reserve.html">Reserve your slot <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a class="btn btn--lg" href="case-files.html">Case files</a></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/js/data.js?v=1795879916"></script>
+  <script src="assets/js/store.js?v=1795874644"></script>
+  <script src="assets/js/core.js?v=1795897299"></script>
+  <script src="assets/js/concierge.js?v=1795896386"></script>
+  <script src="assets/js/pages/kit.js?v=1795880070"></script>
+  <script src="assets/js/pages/gallery.js?v=1795874644"></script>
+</body>
+</html>

@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Car Detailing &amp; Paint Correction Durban, Umhlanga — Mud to Mirror | Argentum Bespoke Motorworks</title>
+  <meta name="description" content="Full decontamination detailing and machine paint correction in Durban and Umhlanga. Swirls, haze and marring removed under inspection lights before protection — quoted after inspection, 1-year warranty.">
+  <meta name="theme-color" content="#050505">
+  <link rel="icon" href="assets/brand/favicon.png">
+  <meta property="og:title" content="Detailing &amp; Paint Correction Durban — Argentum Bespoke Motorworks">
+  <meta property="og:image" content="assets/photo/matte-led.jpg">
+  <script>try{var t=localStorage.getItem('ag.theme.v2')||'light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..800&family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css?v=1795897299">
+  <link rel="stylesheet" href="assets/css/services.css?v=1795880252">
+  <link rel="stylesheet" href="assets/css/v2-inner.css?v=1795880252">
+  <style>
+    /* hero: centred editorial */
+    .dhero { position: relative; min-height: 100svh; display: grid; place-items: center; text-align: center; padding: calc(var(--header-h) + var(--bar-h) + 40px) 0 120px; overflow: hidden; isolation: isolate; }
+    .dhero__bg { position: absolute; inset: 0; z-index: -1; }
+    .dhero__bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+    .dhero__bg::after { content: ''; position: absolute; inset: 0; background: radial-gradient(90% 70% at 50% 45%, rgba(10,10,10,.35), rgba(10,10,10,.85)), linear-gradient(180deg, transparent 70%, var(--bg)); }
+    :root[data-theme="light"] .dhero__bg::after { background: radial-gradient(90% 70% at 50% 45%, rgba(255,255,255,.45), rgba(255,255,255,.88)), linear-gradient(180deg, transparent 70%, var(--bg)); }
+    .dhero .display { font-size: clamp(60px, 13vw, 220px); }
+    .dhero .crumbs { justify-content: center; }
+    .dhero__foot { position: absolute; left: 0; right: 0; bottom: 32px; }
+    .dhero__foot .wrap { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; text-align: left; }
+    .dhero__scroll { display: inline-flex; align-items: center; gap: 12px; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; font-weight: 600; color: var(--head); }
+    .dhero__scroll i { width: 1px; height: 44px; background: linear-gradient(var(--orange), transparent); }
+
+    /* MUD TO MIRROR */
+    .m2m { position: relative; height: 640svh; background: #050505; }
+    .m2m__pin { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+    .m2m__stage { position: absolute; inset: 0; }
+    .m2m__photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; will-change: filter; }
+    .m2m__stage canvas, .m2m__fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+    .m2m__car { position: absolute; inset: 0; pointer-events: none; }
+    .m2m__water { background: repeating-linear-gradient(92deg, transparent 0 11px, rgba(255,255,255,.16) 12px, transparent 14px, transparent 23px, rgba(220,235,255,.1) 24px, transparent 27px), linear-gradient(180deg, rgba(200,220,240,.18), rgba(255,255,255,.04) 40%, rgba(200,220,240,.16)); background-size: 100% 100%, 100% 260%; mix-blend-mode: screen; opacity: 0; }
+    .m2m__haze { background: radial-gradient(60% 50% at 50% 40%, rgba(255,255,255,.22), rgba(255,255,255,.08)); mix-blend-mode: screen; opacity: 0; }
+    .m2m__gloss { background: linear-gradient(100deg, transparent 0 calc(var(--gx, -30) * 1%), rgba(255,255,255,.0) calc((var(--gx, -30) + 2) * 1%), rgba(255,255,255,.55) calc((var(--gx, -30) + 8) * 1%), rgba(255,255,255,0) calc((var(--gx, -30) + 16) * 1%), transparent); mix-blend-mode: screen; opacity: 0; }
+    .m2m__sheen { background: linear-gradient(100deg, transparent 0 calc(var(--sx, -30) * 1%), rgba(255,120,40,.0) calc((var(--sx, -30) + 2) * 1%), rgba(255,110,30,.5) calc((var(--sx, -30) + 10) * 1%), rgba(255,200,150,.25) calc((var(--sx, -30) + 14) * 1%), rgba(255,120,40,0) calc((var(--sx, -30) + 24) * 1%), transparent); mix-blend-mode: screen; opacity: 0; }
+    .m2m__shade { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(5,5,5,.88) 0%, rgba(5,5,5,.55) 34%, rgba(5,5,5,0) 62%), linear-gradient(180deg, rgba(5,5,5,.55), transparent 22%, transparent 70%, rgba(5,5,5,.85)); }
+    .m2m__ui { position: absolute; inset: 0; display: grid; grid-template-rows: 1fr auto; padding: calc(var(--header-h) + 24px) var(--gutter) 28px; max-width: var(--wrap); margin: 0 auto; color: #fff; }
+    .m2m__copy { align-self: center; max-width: 480px; }
+    .m2m__copy .label { color: #fff; }
+    .m2m__copy h2 { color: #fff; font-size: clamp(40px, 5.6vw, 92px); margin: 18px 0 18px; }
+    .m2m__copy p { color: rgba(255,255,255,.78); font-size: clamp(17px, 1.3vw, 20px); min-height: 3.2em; }
+    .m2m__t { display: grid; }
+    .m2m__t > * { grid-area: 1 / 1; transition: opacity .5s var(--ease), transform .7s var(--ease); }
+    .m2m__t > :not(.is-on) { opacity: 0; transform: translateY(14px); pointer-events: none; }
+    .m2m__bar { display: grid; grid-template-columns: auto 1fr; gap: 24px; align-items: center; }
+    .m2m__bar .gauge { --size: 74px; }
+    .m2m__bar .gauge .track { stroke: rgba(255,255,255,.18); }
+    .m2m__bar .gauge .tick { stroke: rgba(255,255,255,.3); }
+    .m2m__bar .gauge .gdot { display: none; }
+    .m2m__ch { display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid rgba(255,255,255,.2); }
+    .m2m__ch button { position: relative; text-align: left; padding: 14px 10px 0 0; color: rgba(255,255,255,.5); font-size: 12px; font-weight: 700; letter-spacing: .22em; transition: color .4s; }
+    .m2m__ch button::before { content: ''; position: absolute; left: 0; right: 10px; top: -1px; height: 2px; background: var(--orange); transform: scaleX(var(--f, 0)); transform-origin: left; }
+    .m2m__ch button small { display: block; font-size: 11px; letter-spacing: .1em; color: rgba(255,255,255,.4); margin-bottom: 4px; font-weight: 600; }
+    .m2m__ch button.is-on { color: #fff; }
+    .m2m__note { position: absolute; right: var(--gutter); top: calc(var(--header-h) + 24px); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: rgba(255,255,255,.7); padding: 7px 12px; border-radius: 999px; background: rgba(10,10,10,.5); backdrop-filter: blur(8px); }
+    .m2m__final { position: absolute; right: calc(var(--gutter) + 60px); top: 38%; font-family: var(--font-serif); font-style: italic; color: #fff; font-size: clamp(56px, 9vw, 150px); line-height: .9; opacity: 0; transform: translateY(30px); text-shadow: 0 10px 60px rgba(0,0,0,.5); }
+    .m2m__final span { color: var(--orange); }
+    @media (max-width: 760px) {
+      .m2m { height: 560svh; }
+      .m2m__shade { background: linear-gradient(180deg, rgba(5,5,5,.85) 0%, rgba(5,5,5,.25) 40%, rgba(5,5,5,.2) 62%, rgba(5,5,5,.92)); }
+      .m2m__copy { align-self: start; }
+      .m2m__ch button { font-size: 9px; letter-spacing: .1em; padding-right: 4px; }
+      .m2m__ch button small { display: none; }
+      .m2m__bar { grid-template-columns: 1fr; gap: 12px; }
+      .m2m__bar .gauge { display: none; }
+      .m2m__final { top: auto; bottom: 120px; right: var(--gutter); }
+      .m2m__note { display: none; }
+    }
+    .m2m.is-static { height: auto; }
+    body.m2m-on .sticky-cta { transform: translate(-50%, 160%); }
+    .m2m.is-static .m2m__pin { position: relative; }
+
+    /* ERASE THE SWIRLS */
+    .sw-row { display: grid; grid-template-columns: 1fr 2.1fr; gap: clamp(24px, 4vw, 64px); align-items: center; }
+    .sw { position: relative; border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 16 / 10; background: #050505; touch-action: none; cursor: crosshair; isolation: isolate; user-select: none; -webkit-user-select: none; }
+    .sw img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(2.1); transform-origin: 37.6% 36.3%; filter: brightness(.62) contrast(1.15) saturate(.8); }
+    .sw__light { position: absolute; z-index: 1; width: 46%; aspect-ratio: 1; left: var(--lx, 58%); top: var(--ly, 34%); transform: translate(-50%, -50%); pointer-events: none; background: radial-gradient(circle, #fff 0, rgba(255,255,255,.95) 2.6%, rgba(255,245,230,.4) 7%, rgba(255,255,255,.1) 24%, transparent 62%); mix-blend-mode: screen; }
+    .sw canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; transition: opacity 1.2s var(--ease); }
+    .sw__hud { position: absolute; z-index: 4; left: 18px; right: 18px; top: 16px; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; pointer-events: none; }
+    .sw__count { padding: 12px 16px; border-radius: 14px; background: rgba(10,10,10,.62); backdrop-filter: blur(10px); color: #fff; }
+    .sw__count small { display: block; font-size: 10px; letter-spacing: .22em; text-transform: uppercase; font-weight: 700; color: rgba(255,255,255,.65); }
+    .sw__count b { font-family: var(--font-display); font-size: clamp(28px, 3vw, 44px); font-weight: 300; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+    .sw__count b span { color: var(--orange); }
+    .sw__bar { height: 3px; border-radius: 2px; background: rgba(255,255,255,.18); margin-top: 8px; overflow: hidden; }
+    .sw__bar i { display: block; height: 100%; width: calc(var(--p, 0) * 1%); background: var(--orange); transition: width .2s; }
+    .sw__done { position: absolute; z-index: 4; inset: auto 0 22px 0; text-align: center; color: #fff; font-family: var(--font-serif); font-style: italic; font-size: clamp(28px, 3.4vw, 52px); opacity: 0; transform: translateY(12px); transition: all .8s var(--ease); pointer-events: none; text-shadow: 0 8px 40px rgba(0,0,0,.6); }
+    .sw.is-done .sw__done { opacity: 1; transform: none; }
+    .sw__pad { position: absolute; z-index: 3; width: 92px; height: 92px; margin: -46px 0 0 -46px; border-radius: 50%; border: 1px solid rgba(255,255,255,.5); background: radial-gradient(circle, rgba(255,78,0,.25), transparent 70%); pointer-events: none; opacity: 0; transition: opacity .3s; }
+    .sw.is-active .sw__pad { opacity: 1; }
+    .sw-ctrl { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
+    @media (max-width: 900px) { .sw-row { grid-template-columns: 1fr; } }
+    @media (max-width: 760px) { .sw { aspect-ratio: 4 / 3; } .sw img { transform: scale(2.4); transform-origin: 38.9% 39.7%; } }
+
+    /* light theme (default): the scroll stage keeps its photo, text sits on an off-white scrim */
+    :root[data-theme="light"] .m2m { background: var(--bg); }
+    :root[data-theme="light"] .m2m__shade { background: linear-gradient(90deg, rgba(var(--scrim-rgb), .95) 0%, rgba(var(--scrim-rgb), .72) 34%, rgba(var(--scrim-rgb), 0) 62%), linear-gradient(180deg, rgba(var(--scrim-rgb), .7), transparent 22%, transparent 70%, rgba(var(--scrim-rgb), .95)); }
+    :root[data-theme="light"] .m2m__ui { color: #0A0A0A; }
+    :root[data-theme="light"] .m2m__copy .label, :root[data-theme="light"] .m2m__copy h2 { color: #0A0A0A; }
+    :root[data-theme="light"] .m2m__copy p { color: rgba(10,10,10,.74); }
+    :root[data-theme="light"] .m2m__bar .gauge .track { stroke: rgba(10,10,10,.14); }
+    :root[data-theme="light"] .m2m__bar .gauge .tick { stroke: rgba(10,10,10,.28); }
+    :root[data-theme="light"] .m2m__ch { border-top-color: rgba(10,10,10,.14); }
+    :root[data-theme="light"] .m2m__ch button { color: rgba(10,10,10,.5); }
+    :root[data-theme="light"] .m2m__ch button small { color: rgba(10,10,10,.45); }
+    :root[data-theme="light"] .m2m__ch button.is-on { color: #0A0A0A; }
+    :root[data-theme="light"] .m2m__note { color: #0A0A0A; background: rgba(255,255,255,.82); box-shadow: 0 8px 20px -12px rgba(20,20,20,.35); }
+    @media (max-width: 760px) {
+      :root[data-theme="light"] .m2m__shade { background: linear-gradient(180deg, rgba(var(--scrim-rgb), .94) 0%, rgba(var(--scrim-rgb), .55) 40%, rgba(var(--scrim-rgb), .3) 62%, rgba(var(--scrim-rgb), .96)); }
+    }
+    :root[data-theme="light"] .sw { background: var(--panel); }
+    :root[data-theme="light"] .sw__count { background: rgba(255,255,255,.85); color: #0A0A0A; box-shadow: 0 10px 24px -14px rgba(20,20,20,.4); }
+    :root[data-theme="light"] .sw__count small { color: rgba(10,10,10,.6); }
+    :root[data-theme="light"] .sw__bar { background: rgba(10,10,10,.12); }
+
+    .dpk { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .dpk .card { display: grid; gap: 14px; align-content: start; }
+    .dpk .card h3 { font-size: clamp(24px, 2.2vw, 32px); }
+    @media (max-width: 760px) { .dpk { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body data-page="detailing-paint-correction" data-service="detailing">
+  <main id="main">
+    <section class="vh " aria-labelledby="vhH">
+      <div class="vh__frame">
+        <img class="vh__img vh__img--dark" src="assets/photo/foam-x6.jpg" alt="A grey SUV covered in thick snow foam during a pre-wash" fetchpriority="high">
+        <div class="vh__veil"></div><div class="vh__light"></div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a>/<a href="services.html">Services</a>/<span>Detailing &amp; correction</span></nav>
+        <span class="label"><span class="n">03</span> / Detailing &amp; paint correction · Durban &amp; Umhlanga</span>
+        <h1 class="vh__title" id="vhH" data-split>Mud to <span class="serif-o">mirror.</span></h1>
+        <div class="vh__row">
+          <div>
+            <p class="vh__lead">Decontamination and machine correction that removes swirls, haze and marring, bringing the paint back to its truest finish before anything is sealed on top.</p>
+            <div class="vh__pills mt-3" style="justify-content:flex-start"><a class="gtag" href="#m2m" style="min-height:44px">Scroll the transformation ↓</a><span class="gtag">Paint depth readings first</span></div>
+          </div>
+          <div class="vh__side"><div class="vhp vglass vglass--dark"><small>Pricing</small><b data-from="num"></b><span>Quoted after inspection</span></div><a class="btn btn--primary btn--lg magnetic" href="reserve.html?service=detailing" data-cursor="BOOK">Request a quote <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="m2m" id="m2m" aria-label="Mud to Mirror — the detailing sequence, scrubbed by scroll">
+      <div class="m2m__pin">
+        <div class="m2m__stage" id="m2mStage">
+          <img class="m2m__photo" src="assets/photo/matte-led.jpg" alt="Close-up of a matte grey bonnet and LED headlight">
+          <canvas class="m2m__grime" aria-hidden="true"></canvas>
+          <div class="m2m__car" aria-hidden="true">
+            <div class="m2m__fx m2m__haze"></div>
+            <canvas class="m2m__iron"></canvas>
+            <div class="m2m__fx m2m__water"></div>
+            <div class="m2m__fx m2m__gloss"></div>
+            <div class="m2m__fx m2m__sheen"></div>
+          </div>
+          <canvas class="m2m__foam" aria-hidden="true"></canvas>
+        </div>
+        <div class="m2m__shade"></div>
+        <span class="m2m__note">Layered treatments drawn over licensed photography</span>
+        <div class="m2m__final" aria-hidden="true">Mirror<span>.</span></div>
+        <div class="m2m__ui">
+          <div class="m2m__copy">
+            <span class="label"><span class="n">01</span> / The transformation</span>
+            <div class="m2m__t" id="m2mText" aria-live="polite"></div>
+          </div>
+          <div class="m2m__bar">
+            <div class="gauge" id="m2mGauge" aria-hidden="true"></div>
+            <div class="m2m__ch" id="m2mCh" role="group" aria-label="Chapters"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="grid-12 mb-5">
+          <div style="grid-column: 1 / span 8"><span class="label"><span class="n">02</span> / Before you book</span><h2 class="h2 mt-3" data-split>Correction is <span class="serif">craft,</span> not a car wash.</h2></div>
+        </div>
+        <div class="facts" data-stagger>
+          <div class="fact"><div class="fact__k"><i>01</i>What's included</div><ul class="list-check"><li>Snow foam &amp; two-bucket wash</li><li>Iron, tar &amp; clay decontamination</li><li>Paint depth readings</li><li>Multi-stage machine polish</li></ul></div>
+          <div class="fact"><div class="fact__k"><i>02</i>Who it's for</div><p>Cars with wash swirls, holograms from careless buffing, dull or hazy paint — and anyone about to invest in PPF or ceramic, who wants the best finish locked in.</p></div>
+          <div class="fact"><div class="fact__k"><i>03</i>How long</div><div class="fact__big">1–2<small>days</small></div><p>A full decontamination detail is a day. Correction usually takes two, depending on paint condition.</p></div>
+          <div class="fact"><div class="fact__k"><i>04</i>Aftercare</div><ul class="list-check"><li>Protect it — ceramic or film</li><li>Two-bucket hand wash only</li><li>Soft microfibre to dry</li><li>Book a maintenance wash</li></ul></div>
+        </div>
+        <div class="dpk mt-5" id="detPk"></div>
+      </div>
+    </section>
+
+    <section class="section section--panel" id="swirls">
+      <div class="wrap sw-row">
+        <div>
+          <span class="label"><span class="n">03</span> / Erase the swirls</span>
+          <h2 class="h2 mt-3" data-split>Polish it <span class="serif-o">yourself.</span></h2>
+          <p class="mt-3">Under a single point of light, wash swirls glow like a spider's web. Drag across the panel — or your finger on a phone — to machine them away.</p>
+          <div class="sw-ctrl">
+            <button class="btn btn--primary" type="button" id="swAuto">Auto-correct</button>
+            <button class="btn" type="button" id="swReset">Reset panel</button>
+          </div>
+          <p class="tiny muted mt-3">Illustration: swirl marks are drawn over licensed photography of a matte coupé.</p>
+        </div>
+        <div class="sw" id="sw" data-cursor="DRAG">
+          <img src="assets/photo/m4-matte.jpg" alt="Matte black performance coupé parked in front of a workshop" loading="lazy">
+          <div class="sw__light" aria-hidden="true"></div>
+          <canvas aria-hidden="true"></canvas>
+          <div class="sw__pad" aria-hidden="true"></div>
+          <div class="sw__hud"><div class="sw__count" role="status" aria-live="polite"><small>Defects removed</small><b><span id="swPct">0</span>%</b><div class="sw__bar"><i></i></div></div></div>
+          <div class="sw__done" aria-hidden="true">That's the Argentum finish.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight proc" aria-labelledby="procH">
+      <div class="wrap">
+        <div class="proc__head">
+          <div><span class="label"><span class="n">04</span> / The process</span><h2 class="h2 mt-3" id="procH" data-split>Measured, then <span class="serif-o">machined.</span></h2></div>
+          <p class="maxw-s">Clear coat is thinner than a sheet of paper. We take only what we must to make the finish true.</p>
+        </div>
+      </div>
+      <div class="proc__bar">
+        <nav class="steps-nav" style="--n:5" aria-label="Process steps">
+          <a href="#step-1"><b>01</b><span>Inspect</span></a><a href="#step-2"><b>02</b><span>Foam &amp; wash</span></a><a href="#step-3"><b>03</b><span>Decontaminate</span></a><a href="#step-4"><b>04</b><span>Correct</span></a><a href="#step-5"><b>05</b><span>Protect</span></a>
+        </nav>
+        <div class="proc__g" data-gauge></div>
+      </div>
+      <div class="proc__steps">
+        <article class="step wrap" id="step-1"><div><div class="step__k">Step <b>01</b>/05</div><h3>Inspect &amp; measure.</h3><p>Paint depth is read panel by panel and every defect is mapped under light, so we know exactly how far we can safely go.</p><span class="step__tip">Readings recorded in your build tracker</span></div><div class="step__media"><img src="assets/photo/foam-x6.jpg" alt="A grey SUV covered in thick snow foam during a pre-wash" loading="lazy"></div></article>
+        <article class="step wrap" id="step-2"><div><div class="step__k">Step <b>02</b>/05</div><h3>Foam &amp; wash.</h3><p>Thick snow foam dwells and softens grit, then a two-bucket wash lifts it off without dragging it across the paint.</p><span class="step__tip">Wheels and arches first</span></div><div class="step__media"><img src="assets/photo/night-motion.jpg" alt="A sports car in motion at night against blurred city lights" loading="lazy"></div></article>
+        <article class="step wrap" id="step-3"><div><div class="step__k">Step <b>03</b>/05</div><h3>Decontaminate.</h3><p>Iron remover bleeds purple as it dissolves brake dust, tar is lifted, and clay pulls out whatever remains bonded to the surface.</p><span class="step__tip">Smooth as glass to the touch</span></div><div class="step__media"><img src="assets/photo/garage-porsche.jpg" alt="A sports car parked alone in a dim underground garage" loading="lazy"></div></article>
+        <article class="step wrap" id="step-4"><div><div class="step__k">Step <b>04</b>/05</div><h3>Machine correction.</h3><p>Compounds and polishes are matched to your paint and worked section by section until swirls and haze are gone.</p><span class="step__tip">Checked under swirl lights after every pass</span></div><div class="step__media"><img src="assets/photo/porsche-tail.jpg" alt="Full-width tail-light bar on a grey sports car" loading="lazy"></div></article>
+        <article class="step wrap" id="step-5"><div><div class="step__k">Step <b>05</b>/05</div><h3>Protect &amp; hand back.</h3><p>A sealant, ceramic or film locks the corrected finish in, so the mirror you collect is the mirror you keep.</p><span class="step__tip">1-year Argentum warranty</span></div><div class="step__media"><img src="assets/photo/m4-matte.jpg" alt="Matte black performance coupé parked in front of a workshop" loading="lazy"></div></article>
+      </div>
+    </section>
+
+    <section class="section section--panel"><div class="wrap" data-ba="detailing" data-n="05" data-title="Paint we've <span class='serif-o'>brought back.</span>"></div></section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="row between mb-5" style="align-items:flex-end">
+          <div><span class="label"><span class="n">06</span> / From the portfolio</span><h2 class="h2 mt-3" data-split>Paint we've <span class="serif">brought back.</span></h2></div>
+          <a class="btn" href="case-files.html">Full portfolio <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+        </div>
+        <div data-cases="detailing"></div>
+      </div>
+    </section>
+
+    <section class="section section--panel">
+      <div class="wrap faqb">
+        <div class="faqb__side"><span class="label"><span class="n">07</span> / Questions</span><h2 class="h2 mt-3" data-split>Detailing, <span class="serif-o">answered.</span></h2><p class="mt-3">Send a few photos to the Concierge and we will tell you what correction your paint needs.</p><button class="btn mt-2" data-open-concierge="quote">Get a quote</button></div>
+        <div data-faq="detailing,ceramic,general" data-general="3"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="endband">
+          <span class="label"><span class="n">08</span> / Reserve</span>
+          <div class="endband__row mt-3">
+            <h2 class="h1" data-split>Ready to give your vehicle <span class="serif-o">some love?</span></h2>
+            <div class="row"><a class="btn btn--primary btn--lg magnetic" href="reserve.html?service=detailing" data-cursor="BOOK">Reserve this service</a><button class="btn btn--lg" data-open-concierge="quote">Ask for a quote</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <a class="sticky-cta btn btn--primary btn--lg" href="reserve.html?service=detailing" data-cursor="BOOK">Reserve this service <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/js/data.js?v=1795879916"></script>
+  <script src="assets/js/store.js?v=1795874644"></script>
+  <script src="assets/js/core.js?v=1795897299"></script>
+  <script src="assets/js/concierge.js?v=1795896386"></script>
+  <script src="assets/js/pages/service.js?v=1795896386"></script>
+  <script src="assets/js/pages/detailing.js?v=1795874644"></script>
+</body>
+</html>

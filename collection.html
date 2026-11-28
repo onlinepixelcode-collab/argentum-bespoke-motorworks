@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Collection — Previous Builds | PPF &amp; Ceramic Coating Durban | Argentum Bespoke Motorworks</title>
+  <meta name="description" content="Previous builds from Argentum's Durban studio: BMW, Volkswagen, Land Rover and Toyota finished in paint protection film, ceramic coating and paint correction. Filter by brand and service.">
+  <meta name="theme-color" content="#050505">
+  <link rel="icon" href="assets/brand/favicon.png">
+  <meta property="og:title" content="The Collection — Argentum Bespoke Motorworks">
+  <meta property="og:image" content="assets/photo/hero-1.jpg">
+  <script>try{var t=localStorage.getItem('ag.theme.v2')||'light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..800&family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css?v=1795897299">
+  <link rel="stylesheet" href="assets/css/pages-b.css?v=1795880252">
+  <link rel="stylesheet" href="assets/css/v2-inner.css?v=1795880252">
+  <style>
+    .col-top { padding: calc(var(--header-h) + var(--bar-h) + clamp(40px, 6vw, 90px)) 0 28px; }
+    .col-top h1 { font-size: clamp(56px, 12vw, 210px); line-height: .82; letter-spacing: -.06em; }
+    .col-top h1 .o { -webkit-text-stroke: 1px var(--head); color: transparent; }
+    .col-top__row { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
+
+    /* Showroom stage */
+    .show { position: relative; overflow: hidden; background: radial-gradient(70% 60% at 50% 0%, color-mix(in srgb, var(--head) 7%, transparent), transparent 70%), var(--bg); }
+    .show::before { content: ''; position: absolute; left: 0; right: 0; top: 64%; bottom: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--head) 4%, transparent), transparent); pointer-events: none; }
+    .show__pin { height: 100svh; min-height: 640px; display: flex; flex-direction: column; justify-content: center; position: relative; }
+    .show__track { display: flex; align-items: flex-end; gap: clamp(20px, 3vw, 48px); padding: calc(var(--header-h) + 10px) var(--gutter) 0; width: max-content; will-change: transform; }
+    .show__intro { width: min(36vw, 460px); flex: 0 0 auto; align-self: center; padding-right: 2vw; }
+    .show__intro .big { font-family: var(--font-display); font-weight: 300; color: var(--head); font-size: clamp(42px, 5vw, 84px); line-height: .9; letter-spacing: -.05em; }
+    .car { position: relative; flex: 0 0 auto; width: clamp(260px, 26vw, 400px); color: var(--head); }
+    .car--land { width: clamp(380px, 40vw, 620px); }
+    .car__stage { position: relative; aspect-ratio: 4/5; border-radius: 12px; overflow: hidden; background: var(--panel); -webkit-box-reflect: below 6px linear-gradient(transparent 72%, rgba(255,255,255,.14)); }
+    .car--land .car__stage { aspect-ratio: 4/3; }
+    .car__stage img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease), filter .6s; }
+    .car:hover .car__stage img, .car:focus-visible .car__stage img { transform: scale(1.06); filter: brightness(.55); }
+    .car__svc { position: absolute; inset: auto 0 0 0; padding: 22px; z-index: 2; transform: translateY(102%); transition: transform .6s var(--ease); background: linear-gradient(180deg, transparent, rgba(0,0,0,.85)); color: #fff; }
+    .car:hover .car__svc, .car:focus-visible .car__svc { transform: none; }
+    .car__svc ol { list-style: none; margin: 0 0 14px; padding: 0; counter-reset: s; }
+    .car__svc li { counter-increment: s; display: flex; gap: 10px; font-size: 14px; padding: 5px 0; border-top: 1px solid rgba(255,255,255,.18); }
+    .car__svc li::before { content: counter(s, decimal-leading-zero); color: var(--orange); font-size: 11px; font-weight: 700; padding-top: 3px; }
+    .car__svc .go { white-space: nowrap; font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; display: inline-flex; gap: 8px; align-items: center; }
+    .car__badge { position: absolute; top: 14px; left: 14px; z-index: 2; }
+    .car__plate { margin-top: 34px; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: baseline; border-top: 1px solid var(--line); padding-top: 14px; }
+    .car__plate .no { font-size: 12px; font-weight: 700; letter-spacing: .16em; color: var(--orange-ink); grid-row: span 2; }
+    .car__plate h2 { font-size: clamp(19px, 1.6vw, 24px); letter-spacing: -.02em; line-height: 1.1; }
+    .car__plate small { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--muted); }
+    .show__end { flex: 0 0 auto; width: clamp(280px, 30vw, 420px); align-self: center; padding: 0 2vw; }
+    .show__hud { position: absolute; left: max(var(--gutter), 96px); right: max(var(--gutter), 96px); bottom: clamp(20px, 4vh, 40px); display: flex; align-items: center; gap: 24px; font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+    .show__bar { flex: 1; height: 1px; background: var(--line); position: relative; }
+    .show__bar i { position: absolute; inset: 0 auto 0 0; width: 0; background: var(--orange); box-shadow: 0 0 10px var(--orange); }
+    .show__hud b { color: var(--head); font-variant-numeric: tabular-nums; }
+    .show__empty { padding: 120px var(--gutter); }
+
+    @media (max-width: 760px) {
+      .show__pin { height: auto; min-height: 0; padding: 32px 0 80px; }
+      .show__scroll { overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+      .show__scroll::-webkit-scrollbar { display: none; }
+      .show__track { padding-top: 0; transform: none !important; }
+      .show__intro { display: none; }
+      .car, .car--land { width: 78vw; scroll-snap-align: center; }
+      .car--land .car__stage { aspect-ratio: 4/5; }
+      .car__svc { transform: none; background: linear-gradient(180deg, transparent, rgba(0,0,0,.8) 40%); }
+      .car__svc ol { display: none; }
+      .car__stage { -webkit-box-reflect: unset; }
+      .car__plate { margin-top: 16px; }
+      .show__end { width: 78vw; scroll-snap-align: center; }
+      .show__hud { position: relative; left: 0; right: 0; bottom: 0; padding: 30px var(--gutter) 0; }
+    }
+
+    /* Ledger below */
+    .ledger { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); }
+    .ledger div { padding: 28px 24px 28px 0; border-right: 1px solid var(--line); }
+    .ledger div + div { padding-left: 24px; }
+    .ledger div:last-child { border-right: 0; }
+    .ledger b { display: block; font-family: var(--font-display); font-weight: 300; font-size: clamp(44px, 5vw, 76px); letter-spacing: -.05em; color: var(--head); line-height: 1; }
+    .ledger span { font-size: 14px; }
+    @media (max-width: 760px) { .ledger { grid-template-columns: 1fr 1fr; } .ledger div:nth-child(2) { border-right: 0; } .ledger div:nth-child(3) { padding-left: 0; } .ledger div { border-bottom: 1px solid var(--line); } }
+    .col-fb { margin-top: 18px; }
+    .col-fb .fbar { border: 1px solid var(--glass-brd); border-radius: 28px; padding: 14px 20px; background: var(--glass-bg); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: var(--glass-hi); margin-top: 0 !important; }
+    .car__stage { border-radius: 24px !important; }
+    .car__stage .gtag--illus { top: auto; bottom: 14px; }
+    .car__plate h2 { font-stretch: 125%; font-weight: 300; }
+  </style>
+</head>
+<body data-page="collection">
+  <main id="main">
+    <section class="vh vh--short" aria-labelledby="vhH">
+      <div class="vh__frame">
+        <img class="vh__img vh__img--mono" src="assets/photo/silhouette.jpg" alt="A low sports car in silhouette against a black backdrop" fetchpriority="high">
+        <div class="vh__veil"></div><div class="vh__light"></div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a>/<span>The Collection</span></nav>
+        <span class="label"><span class="n">—</span> / The Collection</span>
+        <h1 class="vh__title" id="vhH" data-split>Previous <span class="serif-o">builds.</span></h1>
+        <div class="vh__row">
+          <p class="vh__lead">Finished projects from the studio, lined up like a showroom: the car, the work and the days it took. Hover a card for the steps; open it for the full case file. Photography is illustrative.</p>
+          <div class="vh__pills"><span class="gtag"><i></i>Real project facts</span><span class="gtag">Illustrative photography</span></div>
+        </div>
+      </div>
+    </section>
+    <div class="wrap col-fb"><div class="fbar mt-4" id="colFilters">
+          <div class="fbar__grp" role="group" aria-label="Filter by brand"><span class="fbar__lab">Brand</span><span id="fBrand" class="row" style="gap:8px;flex-wrap:nowrap"></span></div>
+          <div class="fbar__grp" role="group" aria-label="Filter by service"><span class="fbar__lab">Service</span><span id="fSvc" class="row" style="gap:8px;flex-wrap:nowrap"></span></div>
+          <span class="fbar__count" id="colCount" aria-live="polite"></span>
+        </div>
+
+
+    <section class="show" id="show" aria-label="Previous builds showroom">
+      <div class="show__pin">
+        <div class="show__scroll" id="showScroll">
+          <div class="show__track" id="showTrack"></div>
+        </div>
+        <div class="show__hud" aria-hidden="true"><span><b id="hudN">01</b> / <span id="hudT">00</span></span><span class="show__bar"><i id="hudBar"></i></span><span class="hide-m">Scroll to drive through</span></div>
+      </div>
+    </section>
+
+    <section class="section--tight">
+      <div class="wrap">
+        <div class="ledger" id="ledger"></div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <span class="glowline"></span>
+      <div class="wrap cta-band__in">
+        <h2 class="h1" style="max-width:14ch" data-split>Keep your vehicle in <span class="serif-o">showroom condition.</span></h2>
+        <div class="row"><a class="btn btn--lg btn--primary magnetic" href="reserve.html">Reserve your slot <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a class="btn btn--lg" href="gallery.html">Studio gallery</a></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/js/data.js?v=1795879916"></script>
+  <script src="assets/js/store.js?v=1795874644"></script>
+  <script src="assets/js/core.js?v=1795897299"></script>
+  <script src="assets/js/concierge.js?v=1795896386"></script>
+  <script src="assets/js/pages/kit.js?v=1795880070"></script>
+  <script src="assets/js/pages/collection.js?v=1795874644"></script>
+</body>
+</html>

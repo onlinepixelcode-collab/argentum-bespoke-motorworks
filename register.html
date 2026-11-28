@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Create your account — Argentum Bespoke Motorworks, Durban</title>
+  <meta name="description" content="Create your Argentum account to reserve PPF, ceramic coating and car wraps in Durban, follow your build live and keep your 1-year warranty certificates.">
+  <meta name="theme-color" content="#050505">
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" href="assets/brand/favicon.png">
+  <meta property="og:title" content="Create your account — Argentum Bespoke Motorworks">
+  <meta property="og:image" content="assets/photo/matte-side.jpg">
+  <script>try{var t=localStorage.getItem('ag.theme.v2')||'light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..800&family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css?v=1795897299">
+  <link rel="stylesheet" href="assets/css/portal.css?v=1795885375">
+  <link rel="stylesheet" href="assets/css/v2-inner.css?v=1795880252">
+</head>
+<body data-page="register">
+  <main id="main">
+    <section class="auth">
+      <div class="auth__media">
+        <img src="assets/photo/matte-side.jpg" alt="A low supercar in near darkness, picked out by a strip of LED light" width="1350" height="1800" style="object-position:50% 60%">
+        <div class="auth__cap">
+          <span class="label"><span class="n">—</span> Join Argentum</span>
+          <h2>Welcome to the new age of vehicle <span class="serif">protection.</span></h2>
+          <p>One account for every car you own: reservations, live build updates with photos from the bay, quotes, invoices and warranty certificates.</p>
+          <div class="auth__specs"><div><b>Live</b>Photo updates</div><div><b>1-year</b>Warranty, every service</div><div><b>POPIA</b>Your data, protected</div></div>
+        </div>
+      </div>
+
+      <div class="auth__form">
+        <div class="auth__card">
+          <div id="signedIn"></div>
+          <span class="label"><span class="n">01</span> / Create your account</span>
+          <h1 data-split>Your garage, <span class="serif-o">reserved.</span></h1>
+          <p class="lead">Takes a minute. We’ll use your mobile for WhatsApp updates while your car is with us.</p>
+
+          <form id="regForm" class="fstack" novalidate>
+            <div id="regA" class="fstack auth-step">
+              <label class="field"><span>Full name</span><input class="input" id="rgName" autocomplete="name" placeholder="First and last name" required></label>
+              <label class="field"><span>Mobile</span><input class="input" id="rgMobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="072 555 0142" required></label>
+              <label class="field"><span>Email</span><input class="input" id="rgEmail" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+
+              <div class="field"><span>How would you like to sign in?</span>
+                <div class="seg" id="regMode" role="group" aria-label="Sign-in method" style="margin:0"><button type="button" data-v="pw" aria-pressed="true">Create a password</button><button type="button" data-v="code" aria-pressed="false">One-time code</button></div>
+              </div>
+              <div id="regPwWrap" class="field">
+                <label for="rgPw">Password</label>
+                <div class="pw-wrap"><input class="input" id="rgPw" type="password" autocomplete="new-password" placeholder="At least 8 characters" data-meter="pwm"><button type="button" class="pw-eye" aria-pressed="false" aria-label="Show password">Show</button></div>
+                <div class="pw-meter" id="pwm" data-s="0" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+                <span class="fhint" id="pwmL" aria-live="polite" style="margin:0">At least 8 characters</span>
+              </div>
+              <div id="regChWrap" class="field" hidden>
+                <span>Send me a one-time code by</span>
+                <div class="seg" id="regCh" role="group" aria-label="Send code by" style="margin:0"><button type="button" data-v="whatsapp" aria-pressed="true">WhatsApp</button><button type="button" data-v="email" aria-pressed="false">Email</button></div>
+                <span class="fhint" style="margin:0">No password to remember — we’ll send a fresh code each time you sign in.</span>
+              </div>
+
+              <label class="check"><input type="checkbox" id="rgPopia" required><span>I agree that Argentum may process my details to manage my bookings and account, as set out in the <a class="link-u" href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a> (POPIA). <span class="orange">*</span></span></label>
+              <label class="check"><input type="checkbox" id="rgMkt"><span class="muted">Send me occasional aftercare tips and studio news. Unsubscribe any time.</span></label>
+            </div>
+
+            <div id="regB" class="fstack auth-step" hidden>
+              <div class="field"><span>Enter the 6-digit code</span><p class="fhint" id="regTo" style="margin:0"></p></div>
+              <div id="regOtp"></div>
+              <div class="otp-meta"><button type="button" id="regBack">← Change details</button><span><button type="button" id="regFill">Use demo code</button> · <button type="button" id="regResend">Resend</button></span></div>
+            </div>
+
+            <p class="ferr" aria-live="assertive"></p>
+            <button class="btn btn--primary btn--lg btn--block" type="submit">Create my account <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+          </form>
+
+          <p class="auth__alt">Already have an account? <a href="login.html">Sign in</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/js/data.js?v=1795879916"></script>
+  <script src="assets/js/store.js?v=1795874644"></script>
+  <script src="assets/js/core.js?v=1795897299"></script>
+  <script src="assets/js/concierge.js?v=1795896386"></script>
+  <script src="assets/js/pages/portal.js?v=1795874644"></script>
+  <script src="assets/js/pages/auth.js?v=1795896386"></script>
+</body>
+</html>

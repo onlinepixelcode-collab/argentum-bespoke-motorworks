@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Knowledge Base — PPF, Ceramic Coating &amp; Wrap FAQs | Argentum Bespoke Motorworks, Durban</title>
+  <meta name="description" content="Answers about paint protection film, ceramic coatings, paint correction, vinyl wraps, booking and courtesy cars at Argentum Bespoke Motorworks in Durban. Search the knowledge base or ask the Concierge.">
+  <meta name="theme-color" content="#050505">
+  <link rel="icon" href="assets/brand/favicon.png">
+  <meta property="og:title" content="Knowledge Base — Argentum Bespoke Motorworks">
+  <meta property="og:image" content="assets/photo/beading-black.jpg">
+  <script>try{var t=localStorage.getItem('ag.theme.v2')||'light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..800&family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css?v=1795897299">
+  <link rel="stylesheet" href="assets/css/pages-b.css?v=1795880252">
+  <link rel="stylesheet" href="assets/css/v2-inner.css?v=1795880252">
+  <style>
+    .kb-hero { padding: calc(var(--header-h) + var(--bar-h) + clamp(40px, 7vw, 110px)) 0 clamp(40px, 5vw, 64px); text-align: center; }
+    .kb-hero h1 { font-size: clamp(48px, 8vw, 136px); line-height: .9; letter-spacing: -.06em; }
+    .kb-hero .crumbs { justify-content: center; }
+    .kb-search { position: relative; max-width: 820px; margin: clamp(32px, 4vw, 52px) auto 0; }
+    .kb-search input { width: 100%; height: 76px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--card); color: var(--head); padding: 0 150px 0 64px; font-size: 19px; transition: border-color .3s, box-shadow .3s; }
+    .kb-search input:focus { outline: none; border-color: var(--orange); box-shadow: 0 0 0 6px var(--orange-soft); }
+    .kb-search input::placeholder { color: var(--muted); }
+    .kb-search svg.mag { position: absolute; left: 26px; top: 50%; transform: translateY(-50%); width: 22px; height: 22px; color: var(--orange); }
+    .kb-search .kb-clear { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); height: 52px; padding: 0 20px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--text); border: 1px solid var(--line-2); opacity: 0; pointer-events: none; transition: opacity .3s; }
+    .kb-search.has-q .kb-clear { opacity: 1; pointer-events: auto; }
+    .kb-sugg { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
+    .kb-status { margin-top: 16px; font-size: 14px; color: var(--muted); min-height: 22px; }
+    .kb-status b { color: var(--head); }
+    @media (max-width: 600px) { .kb-search input { height: 62px; font-size: 16px; padding: 0 92px 0 52px; } .kb-search svg.mag { left: 20px; } .kb-search .kb-clear { height: 42px; padding: 0 14px; } }
+
+    .kb { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: clamp(32px, 6vw, 100px); align-items: start; }
+    .kb__nav { position: sticky; top: calc(var(--header-h) + 24px); }
+    .kb__nav ul { border-left: 1px solid var(--line); margin-top: 16px; }
+    .kb__nav a { display: flex; justify-content: space-between; gap: 10px; padding: 10px 0 10px 18px; margin-left: -1px; border-left: 2px solid transparent; color: var(--text); font-size: 15px; transition: color .3s, border-color .3s; }
+    .kb__nav a span { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+    .kb__nav a:hover, .kb__nav a.is-on { color: var(--head); }
+    .kb__nav a.is-on { border-left-color: var(--orange); }
+    .kb__nav a.is-empty { opacity: .35; }
+    .kb__ask { margin-top: 32px; padding: 22px; border-radius: var(--radius-lg); border: 1px solid var(--line); background: var(--card); }
+    .kb__ask .gauge { --size: 52px; margin-bottom: 14px; }
+    .kb-grp { margin-bottom: clamp(48px, 6vw, 88px); scroll-margin-top: calc(var(--header-h) + 20px); }
+    .kb-grp[hidden] { display: none; }
+    .kb-grp__h { display: flex; align-items: baseline; gap: 16px; margin-bottom: 8px; }
+    .kb-grp__h .n { font-size: 12px; font-weight: 700; letter-spacing: .16em; color: var(--orange-ink); }
+    .kb-grp__h h2 { font-size: clamp(28px, 3vw, 44px); letter-spacing: -.04em; }
+    .acc__item[hidden] { display: none; }
+    .acc__a p { font-size: 17px; }
+    .acc__a .more { display: inline-flex; gap: 8px; align-items: center; margin: -12px 0 26px; font-size: 14px; }
+    .kb-empty { display: none; text-align: left; }
+    .kb-empty.is-on { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; }
+    @media (max-width: 900px) { .kb { grid-template-columns: 1fr; } .kb__nav { position: relative; top: 0; } .kb__nav ul { display: flex; flex-wrap: wrap; gap: 8px; border: 0; } .kb__nav a { border: 1px solid var(--line-2); border-radius: 999px; padding: 6px 14px; margin: 0; font-size: 13px; } .kb__nav a.is-on { border-color: var(--orange); } .kb__ask { display: none; } .kb-empty.is-on { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body data-page="knowledge-base">
+  <main id="main">
+    <header class="vfh vfh--short kb-hero">
+      <img class="vfh__bg" src="assets/photo/hero-3.jpg" alt="" aria-hidden="true" fetchpriority="high"><div class="vfh__veil"></div>
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span>Knowledge Base</nav>
+        <h1 data-split>Ask us <span class="serif-o">anything.</span></h1>
+        <p class="lead maxw-m" style="margin:24px auto 0" data-reveal>Straight answers about film, ceramic, correction, wraps, booking and courtesy cars. Search, browse by service, or ask the Concierge.</p>
+        <form class="kb-search" role="search" id="kbForm" data-reveal onsubmit="return false">
+          <label class="sr-only" for="kbQ">Search the knowledge base</label>
+          <svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input id="kbQ" type="search" autocomplete="off" placeholder="Try “self-healing”, “warranty” or “courtesy car”" aria-describedby="kbStatus">
+          <button type="button" class="kb-clear" id="kbClear">Clear</button>
+        </form>
+        <div class="kb-sugg" id="kbSugg" data-reveal></div>
+        <p class="kb-status" id="kbStatus" aria-live="polite"></p>
+      </div>
+    </header>
+
+    <section class="section--tight" style="padding-top:20px">
+      <div class="wrap kb">
+        <aside class="kb__nav" aria-label="Topics">
+          <div class="label">Topics</div>
+          <ul id="kbNav"></ul>
+          <div class="kb__ask">
+            <div class="gauge" id="kbGauge"></div>
+            <p class="h4 head mb-2">Still wondering?</p>
+            <p class="small mb-3">The Concierge knows our packages, prices and availability.</p>
+            <button class="btn btn--primary btn--sm" data-open-concierge>Ask the Concierge</button>
+          </div>
+        </aside>
+        <div>
+          <div id="kbGroups"></div>
+          <div class="empty kb-empty" id="kbEmpty">
+            <div><p class="h3 head mb-2">No answer for “<span id="kbEq"></span>” yet.</p><p class="mb-0">Ask the Concierge, it can answer most questions instantly, or WhatsApp the studio.</p></div>
+            <div class="row"><button class="btn btn--primary" data-open-concierge>Ask the Concierge</button><a class="btn" id="kbWa" target="_blank" rel="noopener" href="#">WhatsApp</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <span class="glowline"></span>
+      <div class="wrap cta-band__in">
+        <h2 class="h1" style="max-width:14ch" data-split>Ready to give your vehicle some <span class="serif-o">love?</span></h2>
+        <div class="row"><a class="btn btn--lg btn--primary magnetic" href="reserve.html">Reserve your slot <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><button class="btn btn--lg" data-open-concierge>Ask the Concierge</button></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/js/data.js?v=1795879916"></script>
+  <script src="assets/js/store.js?v=1795874644"></script>
+  <script src="assets/js/core.js?v=1795897299"></script>
+  <script src="assets/js/concierge.js?v=1795896386"></script>
+  <script src="assets/js/pages/kit.js?v=1795880070"></script>
+  <script src="assets/js/pages/kb-data.js?v=1795879916"></script>
+  <script src="assets/js/pages/knowledge-base.js?v=1795874644"></script>
+</body>
+</html>

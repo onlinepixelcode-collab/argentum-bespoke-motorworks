@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>About Argentum — PPF, Ceramic &amp; Wrap Studio in Durban | Argentum Bespoke Motorworks</title>
+  <meta name="description" content="Inside Argentum Bespoke Motorworks at Flamingo Business Park, Durban: the studio, our values, our dealer partners and the 1-year warranty behind every PPF, ceramic coating and wrap.">
+  <meta name="theme-color" content="#050505">
+  <link rel="icon" href="assets/brand/favicon.png">
+  <meta property="og:title" content="About Argentum — Argentum Bespoke Motorworks">
+  <meta property="og:image" content="assets/photo/tunnel.jpg">
+  <script>try{var t=localStorage.getItem('ag.theme.v2')||'light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..800&family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css?v=1795898083">
+  <link rel="stylesheet" href="assets/css/pages-b.css?v=1795898083">
+  <link rel="stylesheet" href="assets/css/v2-inner.css?v=1795898083">
+  <link rel="preload" as="image" href="assets/photo/tunnel.jpg">
+  <style>
+    /* ---------- 01 hero: framed tunnel + overhead light sweep ---------- */
+    .sx .vh__frame { justify-content: flex-end; }
+    .sx .vh__img { object-position: 50% 62%; filter: brightness(.55) saturate(.8) contrast(1.08); }
+    .sx__tubes { position: absolute; z-index: 1; top: calc(var(--header-h) + 6px); left: 12%; right: 12%; display: grid; gap: 12px; pointer-events: none; }
+    .sx__tubes i { display: block; height: 2px; border-radius: 2px; background: rgba(255,255,255,.08); }
+    .sx.is-lit .sx__tubes i { animation: sxTube 1.2s steps(1) forwards; } .sx.is-lit .sx__tubes i:nth-child(2) { animation-delay: .2s; }
+    @keyframes sxTube { 0% { background: #fff; box-shadow: 0 0 16px 3px rgba(255,255,255,.6); } 8% { background: rgba(255,255,255,.12); box-shadow: none; } 16% { background: #fff; box-shadow: 0 0 16px 3px rgba(255,255,255,.6); } 24% { background: rgba(255,255,255,.15); box-shadow: none; } 36%, 100% { background: rgba(255,255,255,.95); box-shadow: 0 0 20px 5px rgba(255,255,255,.45), 0 0 90px 24px rgba(255,255,255,.1); } }
+    .sx__sweep { position: absolute; inset: 0; z-index: 0; pointer-events: none; background: linear-gradient(100deg, transparent 35%, rgba(255,255,255,.16) 48%, rgba(255,255,255,.04) 52%, transparent 60%); background-size: 260% 100%; background-position: 140% 0; mix-blend-mode: screen; opacity: 0; }
+    .sx.is-lit .sx__sweep { animation: sxSweep 2.4s .5s cubic-bezier(.65,0,.35,1) forwards; }
+    @keyframes sxSweep { 0% { background-position: 140% 0; opacity: 0; } 12% { opacity: 1; } 100% { background-position: -40% 0; opacity: 0; } }
+    .sx__word { font-family: var(--font-display); font-stretch: 125%; font-weight: 100; font-size: clamp(54px, 13vw, 250px); line-height: .8; letter-spacing: -.05em; color: rgba(255,255,255,.94); margin: 0; white-space: nowrap; text-transform: uppercase; }
+    .sx__serif { display: block; font-family: var(--font-serif); font-style: italic; font-size: clamp(34px, 5.4vw, 96px); line-height: .95; color: #fff; margin: 14px 0 0; letter-spacing: -.02em; }
+    .sx__serif em { color: #FF6A1F; font-style: italic; }
+    @media (max-width: 560px) { .sx__word { font-size: 11.6vw; } }
+    @media (prefers-reduced-motion: reduce) { .sx__tubes i { background: rgba(255,255,255,.9) !important; animation: none !important; } .sx__sweep { display: none; } }
+
+    /* ---------- 02 manifesto ---------- */
+    .mf { text-align: center; }
+    .mf__big { font-family: var(--font-display); font-stretch: 125%; font-weight: 200; font-size: clamp(30px, 4.6vw, 80px); line-height: 1.04; letter-spacing: -.035em; color: var(--head); margin: 26px auto 0; max-width: 18ch; text-wrap: balance; }
+    .mf__big .w { opacity: .14; transition: opacity .35s; }
+    .mf__big .w.is-on { opacity: 1; }
+    .mf__big .serif-o { font-size: 1.05em; }
+    .mf .label { justify-content: center; }
+    .mf__sub { max-width: 520px; margin: 30px auto 0; color: var(--text); }
+
+    /* ---------- 03 story + founder ---------- */
+    .fd { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(24px, 5vw, 80px); align-items: center; }
+    .fd__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 32px; margin-top: 26px; }
+    .fd__cols h3 { font-size: 13px; letter-spacing: .22em; text-transform: uppercase; font-family: var(--font-body); font-weight: 500; color: var(--head); margin: 0 0 10px; }
+    .fd__cols p { font-size: 15px; margin: 0; }
+    .fd__stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 30px; }
+    .fd__stat { padding: 16px; border-radius: 20px; }
+    .fd__stat b { display: block; font-family: var(--font-display); font-stretch: 125%; font-weight: 200; font-size: clamp(28px, 2.6vw, 42px); line-height: 1; letter-spacing: -.035em; color: var(--head); }
+    .fd__stat b small { font-size: .42em; color: var(--muted); margin-left: 4px; letter-spacing: 0; }
+    .fd__stat > span { display: block; font-size: 12px; color: var(--muted); margin-top: 8px; line-height: 1.35; }
+    .fq { position: relative; padding: clamp(28px, 3.4vw, 52px); border-radius: 32px; overflow: hidden; }
+    .fq::before { content: ''; position: absolute; right: -20%; top: -30%; width: 70%; height: 70%; background: radial-gradient(closest-side, rgba(255,78,0,.2), transparent); pointer-events: none; }
+    .fq__mark { position: absolute; right: clamp(20px, 3vw, 40px); top: clamp(16px, 2.4vw, 32px); font-family: var(--font-serif); font-style: italic; font-size: clamp(120px, 14vw, 200px); line-height: .8; color: var(--orange); opacity: .22; pointer-events: none; }
+    .fq blockquote { margin: 18px 0 0; }
+    .fq blockquote p { font-family: var(--font-display); font-stretch: 125%; font-weight: 200; font-size: clamp(24px, 2.6vw, 42px); line-height: 1.12; letter-spacing: -.03em; color: var(--head); margin: 0; }
+    .fq blockquote p em { font-family: var(--font-serif); font-stretch: 100%; font-style: italic; color: var(--orange-ink); font-size: 1.08em; letter-spacing: -.01em; }
+    .fq figcaption { display: flex; align-items: center; gap: 16px; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }
+    .fq__mn { position: relative; width: 58px; height: 58px; flex: 0 0 58px; }
+    .fq__mn .gauge { --size: 58px; position: absolute; inset: 0; }
+    .fq__mn span { position: absolute; inset: 0; display: grid; place-items: center; font-size: 12px; letter-spacing: .14em; color: var(--head); font-weight: 600; }
+    .fq figcaption b { display: block; color: var(--head); font-weight: 500; font-size: 16px; }
+    .fq figcaption small { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
+    @media (max-width: 900px) { .fd { grid-template-columns: minmax(0, 1fr); } .fd > * { min-width: 0; } .fd__stats { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .fd__cols { grid-template-columns: 1fr; gap: 14px; } .fd__cols p { font-size: 14px; } .fd__stats { margin-top: 18px; } .fd__stat { padding: 12px 14px; } }
+
+    /* ---------- 04 values ---------- */
+    .vl__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: clamp(24px, 3vw, 40px); height: min(62svh, 600px); }
+    .vl__p { position: relative; border-radius: 28px; overflow: hidden; isolation: isolate; color: #fff; display: flex; flex-direction: column; justify-content: flex-end; padding: 14px; outline: none; }
+    .vl__p > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; filter: brightness(.55) grayscale(.35); transform: scale(1.06); transition: transform 1.4s var(--ease), filter .8s var(--ease); }
+    .vl__p::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(0,0,0,.2), rgba(0,0,0,0) 35%, rgba(0,0,0,.7)); }
+    .vl__k { position: absolute; top: 18px; left: 20px; font-size: 11px; letter-spacing: .26em; color: #FF6A1F; font-weight: 600; }
+    .vl__g { padding: 18px 20px; border-radius: 20px; }
+    .vl__g h3 { font-family: var(--font-display); font-stretch: 125%; font-weight: 200; color: #fff; font-size: clamp(24px, 2.2vw, 38px); letter-spacing: -.035em; line-height: 1; margin: 0; }
+    .vl__g h3 i { font-style: normal; color: #FF6A1F; }
+    .vl__g p { display: grid; grid-template-rows: 0fr; margin: 0; transition: grid-template-rows .6s var(--ease), margin .6s var(--ease); font-size: 14px; color: rgba(255,255,255,.8); line-height: 1.45; }
+    .vl__g p > span { overflow: hidden; }
+    .vl__p:hover > img, .vl__p:focus-visible > img, .vl__p.is-open > img { transform: scale(1); filter: brightness(.7) grayscale(0); }
+    .vl__p:hover .vl__g p, .vl__p:focus-visible .vl__g p, .vl__p.is-open .vl__g p { grid-template-rows: 1fr; margin-top: 12px; }
+    .vl__p:focus-visible { box-shadow: 0 0 0 2px var(--orange); }
+    @media (hover: none), (max-width: 900px) { .vl__g p { grid-template-rows: 1fr; margin-top: 10px; } }
+    @media (max-width: 900px) { .vl__grid { grid-template-columns: 1fr 1fr; height: auto; } .vl__p { min-height: 250px; } }
+    @media (max-width: 560px) { .vl__p { min-height: 0; aspect-ratio: auto; height: calc((100svh - 330px) / 2); min-height: 200px; border-radius: 22px; padding: 8px; } .vl__g { padding: 12px; border-radius: 16px; } .vl__g h3 { font-size: 20px; } .vl__g p { font-size: 12px; line-height: 1.35; } .vl__k { top: 12px; left: 14px; } .vl__grid { gap: 8px; } }
+
+    /* ---------- 05 inside the studio ---------- */
+    .in__head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; }
+    .in__head p { max-width: 380px; margin: 0; }
+    .in__track { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 26px var(--gutter) 6px; margin-top: 4px; cursor: grab; overscroll-behavior-x: contain; }
+    .in__track::-webkit-scrollbar { display: none; }
+    .in__card { position: relative; flex: 0 0 clamp(250px, 26vw, 380px); height: min(46svh, 440px); border-radius: 26px; overflow: hidden; isolation: isolate; color: #fff; scroll-snap-align: start; display: flex; flex-direction: column; justify-content: flex-end; padding: 12px; }
+    .in__card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; filter: brightness(.72); transition: transform 1.2s var(--ease); }
+    .in__card:hover img { transform: scale(1.05); }
+    .in__card::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, transparent 45%, rgba(0,0,0,.75)); }
+    .in__cap { padding: 14px 16px; border-radius: 18px; }
+    .in__cap small { display: block; font-size: 10.5px; letter-spacing: .22em; text-transform: uppercase; color: #FF6A1F; margin-bottom: 6px; }
+    .in__cap b { display: block; font-family: var(--font-display); font-stretch: 125%; font-weight: 300; font-size: 18px; letter-spacing: -.02em; color: #fff; }
+    .in__cap span { display: block; font-size: 13px; color: rgba(255,255,255,.75); margin-top: 4px; line-height: 1.4; }
+    .in__nav { display: flex; gap: 8px; }
+    .in__nav button { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; color: var(--head); }
+    .in__nav svg { width: 18px; height: 18px; }
+    .in__partners { display: grid; grid-template-columns: auto 1fr; gap: 10px 40px; align-items: center; margin-top: clamp(24px, 4vh, 44px); padding-top: clamp(18px, 3vh, 30px); border-top: 1px solid var(--line); }
+    .in__partners ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px clamp(20px, 4vw, 64px); justify-content: flex-end; }
+    .in__partners li { font-family: var(--font-display); font-stretch: 125%; font-weight: 100; font-size: clamp(26px, 3.4vw, 58px); letter-spacing: -.04em; line-height: 1.05; color: var(--head); }
+    .in__partners li em { font-family: var(--font-serif); font-stretch: 100%; font-style: italic; font-weight: 400; color: var(--orange-ink); }
+    @media (max-width: 900px) { .in__partners { grid-template-columns: 1fr; } .in__partners ul { justify-content: flex-start; } }
+    @media (max-width: 560px) { .in__card { flex-basis: 76vw; height: min(40svh, 330px); } .in__nav { display: none; } .in__partners li { font-size: 24px; } .in__cap span { display: none; } }
+
+    /* ---------- 06 warranty ---------- */
+    .wp { min-height: calc(100svh - 24px); display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: end; gap: 24px; padding: clamp(24px, 4vw, 56px); }
+    .wp__big { font-family: var(--font-display); font-stretch: 125%; font-weight: 100; font-size: clamp(120px, 22vw, 380px); line-height: .78; letter-spacing: -.07em; color: #fff; }
+    .wp__big span { font-family: var(--font-serif); font-stretch: 100%; font-style: italic; font-weight: 400; font-size: .3em; letter-spacing: -.02em; color: #FF6A1F; margin-left: .1em; }
+    .wp .label { color: rgba(255,255,255,.8); }
+    .wp__card { padding: clamp(22px, 2.6vw, 36px); border-radius: 26px; }
+    .wp__card h2 { font-family: var(--font-display); font-stretch: 125%; font-weight: 250; font-size: clamp(24px, 2.4vw, 38px); letter-spacing: -.03em; line-height: 1.05; color: #fff; margin: 0 0 12px; }
+    .wp__card p { font-size: 15px; margin: 0 0 20px; }
+    .wp__chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
+    @media (max-width: 900px) { .wp { grid-template-columns: 1fr; align-content: end; } }
+
+    /* ---------- 07 milestones: horizontal glowing line ---------- */
+    .ms { overflow: hidden; }
+    .ms__vp { position: relative; margin-top: clamp(28px, 5vh, 56px); }
+    .ms__track { position: relative; padding: 46px var(--gutter) 10px; width: max-content; will-change: transform; }
+    .ms__list { list-style: none; margin: 0; padding: 0; display: flex; gap: 14px; }
+    .ms__line { position: absolute; left: var(--gutter); right: var(--gutter); top: 18px; height: 2px; background: var(--line-2); }
+    .ms__line i { position: absolute; inset: 0 auto 0 0; width: calc(var(--p, 0) * 100%); background: linear-gradient(90deg, #FF4E00, #FF8A4A); box-shadow: 0 0 14px 2px rgba(255,78,0,.65), 0 0 40px 6px rgba(255,78,0,.25); border-radius: 2px; }
+    .ms__it { position: relative; flex: 0 0 clamp(250px, 22vw, 400px); }
+    .ms__it::before { content: ''; position: absolute; top: -34px; left: 22px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--line-2); transition: background .4s, border-color .4s, box-shadow .4s; }
+    .ms__it.is-on::before { background: var(--orange); border-color: var(--orange); box-shadow: 0 0 0 5px rgba(255,78,0,.18), 0 0 18px rgba(255,78,0,.8); }
+    .ms__card { padding: 22px; border-radius: 22px; height: 100%; min-height: clamp(200px, 26svh, 300px); }
+    .ms__card small { display: block; font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: var(--orange-ink); margin-bottom: 12px; }
+    .ms__card h3 { font-size: clamp(18px, 1.5vw, 22px); line-height: 1.15; margin: 0 0 10px; }
+    .ms__card p { font-size: 14px; margin: 0; }
+    .ms__it--now .ms__card { border-color: rgba(255,120,60,.55); background: linear-gradient(160deg, rgba(255,78,0,.16), rgba(255,255,255,.03) 60%); }
+    .ms__it--now .btn { margin-top: 16px; }
+    .ms__hint { display: none; font-size: 12px; color: var(--muted); margin-top: 10px; padding-inline: var(--gutter); }
+    @media (max-width: 900px) {
+      .ms__vp { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+      .ms__vp::-webkit-scrollbar { display: none; }
+      .ms__it { flex-basis: 74vw; scroll-snap-align: start; }
+      .ms__hint { display: block; }
+    }
+
+    /* ---------- 08 closing frame ---------- */
+    .cx { min-height: min(calc(100svh - 24px), 760px); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: clamp(28px, 5vw, 64px); }
+    .cx h2 { font-family: var(--font-display); font-stretch: 125%; font-weight: 200; color: #fff; font-size: clamp(40px, 7vw, 124px); line-height: .92; letter-spacing: -.045em; margin: 18px 0 0; max-width: 14ch; }
+    .cx h2 .serif { color: #fff; }
+    .cx p { max-width: 460px; color: rgba(255,255,255,.78); margin: 22px auto 0; }
+    .cx__btns { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 28px; }
+    .cx .label { color: rgba(255,255,255,.8); justify-content: center; }
+    .cx__addr { margin-top: 26px; }
+    .vframe-sec { padding-block: 12px; }
+    @media (max-width: 760px) { .vframe-sec { padding-bottom: calc(86px + env(safe-area-inset-bottom)); } .wp, .cx { min-height: calc(100svh - 110px); } }
+    .in__partners > div:first-child { display: grid; justify-items: start; gap: 4px; }
+    @media (max-height: 820px) and (min-width: 901px) { .in__card { height: min(42svh, 400px); } .in__partners { margin-top: 18px; padding-top: 14px; } .in__partners li { font-size: clamp(24px, 3vw, 44px); } .in__track { padding-top: 18px; } }
+    @media (max-width: 760px) {
+      .fd__cols { display: none; }
+      .fd__stats { display: flex; overflow-x: auto; scrollbar-width: none; margin-inline: calc(var(--gutter) * -1); padding: 2px var(--gutter) 6px; }
+      .fd__stats::-webkit-scrollbar { display: none; }
+      .fd__stat { flex: 0 0 140px; }
+      .fd { gap: 18px; }
+      .fq { padding: 22px; border-radius: 24px; } .fq blockquote p { font-size: 22px; } .fq figcaption { margin-top: 18px; padding-top: 16px; } .fq__mark { font-size: 100px; }
+      .vl__p { height: calc((100svh - 360px) / 2); min-height: 180px; }
+      .vl__grid { margin-top: 16px; }
+      .in__card { height: min(36svh, 300px); }
+      .in__partners { margin-top: 14px; padding-top: 14px; gap: 6px; }
+      .in__partners li { font-size: 22px; }
+      #values .maxw-s { display: none; }
+    }
+) -->
+<style>
+    .grv { padding: clamp(28px, 5vw, 64px) 0; }
+    .grv__band { position: relative; overflow: hidden; isolation: isolate; display: flex; align-items: center; justify-content: space-between; gap: clamp(20px, 4vw, 56px); padding: clamp(28px, 4vw, 48px) clamp(24px, 4.5vw, 60px); border-radius: 28px; color: #fff;
+      background: radial-gradient(120% 140% at 0% 0%, #FF7A35 0%, #FF4E00 45%, #D93F00 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 30px 70px -40px rgba(255,78,0,.7); }
+    .grv__band::after { content: ""; position: absolute; right: -60px; top: -80px; width: 320px; height: 320px; border-radius: 50%; z-index: -1; background: radial-gradient(circle, rgba(255,255,255,.22), transparent 65%); }
+    .grv__lab { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.8); } .grv__lab .n { color: #fff; font-weight: 600; }
+    .grv h2 { margin: 10px 0 8px; color: #fff; font-family: var(--font-display); font-stretch: 125%; font-weight: 300; font-size: clamp(28px, 3.2vw, 46px); line-height: 1.05; letter-spacing: -.03em; }
+    .grv h2 .serif-o { color: #fff; }
+    .grv p { margin: 0; max-width: 46ch; color: rgba(255,255,255,.88); font-size: 16px; line-height: 1.5; }
+    .grv__btns { display: flex; flex-wrap: wrap; gap: 10px; flex-shrink: 0; }
+    .grv__btn { min-height: 48px; display: inline-flex; align-items: center; gap: 10px; padding: 0 22px; border-radius: 999px; font-weight: 500; text-decoration: none; transition: transform .3s var(--ease), background .3s, color .3s; }
+    .grv__btn--solid { background: #fff; color: #0A0A0A; } .grv__btn--solid svg { color: #FF4E00; }
+    .grv__btn--ghost { background: rgba(255,255,255,.12); color: #fff; border: 1px solid rgba(255,255,255,.55); }
+    .grv__btn:hover { transform: translateY(-2px); } .grv__btn--ghost:hover { background: #fff; color: #0A0A0A; }
+    @media (max-width: 860px) { .grv__band { flex-direction: column; align-items: flex-start; } }
+    @media (max-width: 480px) { .grv__btns, .grv__btn { width: 100%; } .grv__btn { justify-content: center; } }
+
+    /* ---------- light theme (default): light studio frames, dark type ---------- */
+    :root[data-theme="light"] .sx .vh__img { filter: saturate(.85) contrast(1.02) brightness(1.04); }
+    :root[data-theme="light"] .sx__tubes i { background: rgba(10,10,10,.08); }
+    @keyframes sxTubeL { 0% { background: #FF4E00; box-shadow: 0 0 14px 2px rgba(255,78,0,.5); } 8% { background: rgba(10,10,10,.1); box-shadow: none; } 16% { background: #FF4E00; box-shadow: 0 0 14px 2px rgba(255,78,0,.5); } 24% { background: rgba(10,10,10,.12); box-shadow: none; } 36%, 100% { background: #FF4E00; box-shadow: 0 0 16px 3px rgba(255,78,0,.4), 0 0 70px 18px rgba(255,78,0,.1); } }
+    :root[data-theme="light"] .sx.is-lit .sx__tubes i { animation-name: sxTubeL; }
+    :root[data-theme="light"] .sx__sweep { mix-blend-mode: normal; background-image: linear-gradient(100deg, transparent 35%, rgba(255,255,255,.55) 48%, rgba(255,255,255,.15) 52%, transparent 60%); }
+    :root[data-theme="light"] .sx__word { color: #0A0A0A; }
+    :root[data-theme="light"] .sx__serif { color: #0A0A0A; }
+    :root[data-theme="light"] .sx__serif em, :root[data-theme="light"] .wp__big span { color: #FF4E00; }
+    @media (prefers-reduced-motion: reduce) { :root[data-theme="light"] .sx__tubes i { background: #FF4E00 !important; } }
+
+    :root[data-theme="light"] .vl__p, :root[data-theme="light"] .in__card { color: #0A0A0A; background: var(--studio); box-shadow: 0 24px 60px -36px rgba(20,20,20,.35); }
+    :root[data-theme="light"] .vl__p > img { filter: saturate(.8) brightness(.98); }
+    :root[data-theme="light"] .vl__p:hover > img, :root[data-theme="light"] .vl__p:focus-visible > img, :root[data-theme="light"] .vl__p.is-open > img { filter: none; }
+    :root[data-theme="light"] .in__card img { filter: none; }
+    :root[data-theme="light"] .vl__p::after, :root[data-theme="light"] .in__card::after { background: linear-gradient(180deg, rgba(255,255,255,0) 50%, rgba(255,255,255,.3)); }
+    :root[data-theme="light"] .vl__k { top: 14px; left: 14px; padding: 6px 11px; border-radius: 999px; color: #D94200; background: rgba(255,255,255,.88); box-shadow: 0 6px 18px -10px rgba(20,20,20,.35); }
+    :root[data-theme="light"] .vl__g h3, :root[data-theme="light"] .in__cap b { color: #0A0A0A; }
+    :root[data-theme="light"] .vl__g h3 i { color: #FF4E00; }
+    :root[data-theme="light"] .vl__g p, :root[data-theme="light"] .in__cap span { color: rgba(10,10,10,.72); }
+    :root[data-theme="light"] .in__cap small { color: #D94200; }
+
+    :root[data-theme="light"] .wp__big, :root[data-theme="light"] .wp__card h2, :root[data-theme="light"] .cx h2, :root[data-theme="light"] .cx h2 .serif { color: #0A0A0A; }
+    :root[data-theme="light"] .wp .label, :root[data-theme="light"] .cx .label { color: rgba(10,10,10,.7); }
+    :root[data-theme="light"] .cx p { color: rgba(10,10,10,.72); }
+    :root[data-theme="light"] .cx::after { background: radial-gradient(70% 70% at 50% 50%, rgba(var(--scrim-rgb), .92), rgba(var(--scrim-rgb), .6)); }
+    :root[data-theme="light"] .ms__it--now .ms__card { background: linear-gradient(160deg, rgba(255,78,0,.12), rgba(255,255,255,.7) 60%); }
+  
+    /* ---------- about: your visit ---------- */
+    .ab-visit__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .ab-visit__card { position: relative; padding: clamp(22px, 2.6vw, 34px); border-radius: 26px; display: flex; flex-direction: column; gap: 10px; }
+    .ab-visit__n { font-family: var(--font-display); font-stretch: 125%; font-weight: 200; font-size: clamp(40px, 4vw, 64px); line-height: .9; letter-spacing: -.05em; color: transparent; -webkit-text-stroke: 1.5px #FF4E00; }
+    .ab-visit__card h3 { margin: 6px 0 0; font-family: var(--font-display); font-stretch: 125%; font-weight: 400; font-size: clamp(20px, 1.6vw, 24px); letter-spacing: -.02em; }
+    .ab-visit__card p { margin: 0; font-size: 15px; line-height: 1.55; color: var(--text); flex: 1; }
+    .ab-visit__card small { font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--orange-ink); margin-top: 6px; }
+    @media (max-width: 900px) { .ab-films__in { grid-template-columns: 1fr; } .ab-visit__grid { grid-template-columns: 1fr; } }
+    .sx__img { object-position: 50% 42%; }
+
+    /* ---------- films we fit: slim band, monochrome logo marquee ---------- */
+    .ab-films { padding: clamp(18px, 2.6vw, 30px) 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--card); }
+    .ab-films__row { display: grid; grid-template-columns: minmax(220px, 320px) minmax(0, 1fr); gap: 18px clamp(24px, 4vw, 64px); align-items: center; }
+    .ab-films__lead h2 { margin: 8px 0 0; font-family: var(--font-display); font-stretch: 125%; font-weight: 300; font-size: clamp(18px, 1.5vw, 23px); letter-spacing: -.025em; line-height: 1.15; }
+    .ab-films__marq { min-width: 0; }
+    .ab-films__marq .marquee__track { gap: clamp(44px, 5vw, 88px); padding-right: clamp(44px, 5vw, 88px); animation-duration: 28s; }
+    .ab-films__logo { display: flex; align-items: center; height: 44px; flex: none; }
+    .ab-films__logo img { height: 24px; width: auto; display: block; filter: grayscale(1) contrast(1.05); opacity: .72; transition: filter .4s var(--ease), opacity .4s var(--ease); }
+    .ab-films__marq:hover .ab-films__logo img { filter: none; opacity: 1; }
+    :root[data-theme="dark"] .ab-films__logo img { filter: grayscale(1) invert(1) contrast(1.1); }
+    :root[data-theme="dark"] .ab-films__marq:hover .ab-films__logo img { filter: invert(1); }
+    @media (max-width: 760px) { .ab-films__row { grid-template-columns: 1fr; gap: 10px; } .ab-films__logo { height: 38px; } .ab-films__logo img { height: 20px; } }
+
+    /* ---------- inside the studio: numbered steps, no photography ---------- */
+    .in__steps { list-style: none; margin: clamp(22px, 3vw, 36px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .in__step { position: relative; display: grid; grid-template-rows: auto 1fr; gap: 16px; min-height: 236px; padding: clamp(22px, 2.4vw, 32px); border-radius: 24px; background: var(--card); border: 1px solid var(--line); transition: transform .55s var(--ease), box-shadow .55s var(--ease), border-color .4s; }
+    .in__step:hover { transform: translateY(-4px); box-shadow: 0 34px 70px -44px rgba(0,0,0,.38); border-color: rgba(255,78,0,.35); }
+    .in__num { font-family: var(--font-display); font-stretch: 125%; font-weight: 200; font-size: clamp(44px, 4.4vw, 72px); line-height: .9; letter-spacing: -.05em; color: transparent; -webkit-text-stroke: 1.5px #FF4E00; transition: color .4s var(--ease); }
+    .in__step:hover .in__num { color: #FF4E00; }
+    .in__step small { display: block; font-size: 10.5px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--orange-ink); margin-bottom: 8px; }
+    .in__step h3 { margin: 0 0 8px; font-family: var(--font-display); font-stretch: 125%; font-weight: 400; font-size: clamp(19px, 1.5vw, 23px); letter-spacing: -.02em; color: var(--head); }
+    .in__step p { margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--text); }
+    @media (max-width: 900px) { .in__steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .in__steps { grid-template-columns: 1fr; } .in__step { min-height: 0; } }
+</style>
+</head>
+<body data-page="studio">
+  <main id="main">
+    <!-- 01 hero -->
+    <section class="vh sx" id="sx" aria-labelledby="sxH">
+      <div class="vh__frame">
+        <img class="vh__img sx__img" src="assets/photo/about-hero.jpg" alt="Orange Mercedes-AMG GT Black Series parked nose-on in front of a dark studio door" fetchpriority="high">
+        <div class="vh__veil"></div><div class="sx__sweep"></div>
+        
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a>/<span>About Argentum</span></nav>
+        <span class="label"><span class="n">01</span> / Flamingo Business Park, Durban</span>
+        <h1 id="sxH" style="margin:16px 0 0"><span class="sx__word" data-split>Argentum</span><span class="sx__serif">Where finishes are <em>made.</em></span></h1>
+        <div class="vh__row">
+          <p class="vh__lead">A Durban studio built for one thing: protecting the cars people love with film, ceramic and craft, then handing them back better than they arrived.</p>
+          <div class="vh__pills"><span class="gtag"><i></i>Unit 11, 83 Intersite Avenue</span><span class="gtag">1-year warranty · every service</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 manifesto -->
+    <section class="vsec mf" id="mf" aria-labelledby="mfH">
+      <div class="wrap">
+        <span class="label"><span class="n">02</span> / Our story</span>
+        <h2 class="mf__big" id="mfH">Film, ceramic, correction and wraps under one roof, by the same hands, to <span class="serif-o">one standard.</span></h2>
+        <p class="mf__sub" data-reveal>Argentum began with a simple frustration: beautiful cars losing their finish to stone chips, swirls and sun, and protection work that was rushed, cut around and forgotten the day the car left.</p>
+      </div>
+    </section>
+
+
+    <!-- films we fit -->
+    <section class="ab-films" aria-labelledby="flH">
+      <div class="wrap ab-films__row">
+        <div class="ab-films__lead"><span class="label"><span class="n">—</span> / Films we fit</span><h2 id="flH">Cast films from the four names <span class="serif-o">we trust.</span></h2></div>
+        <div class="marquee ab-films__marq" aria-label="Film brands we fit: 3M, Avery Dennison, Hexis and KPMF">
+          <div class="marquee__track"><span class="ab-films__logo"><img src="assets/brands/3m.svg" alt="3M" loading="lazy"></span><span class="ab-films__logo"><img src="assets/brands/avery-dennison.svg" alt="Avery Dennison" loading="lazy"></span><span class="ab-films__logo"><img src="assets/brands/hexis.svg" alt="Hexis" loading="lazy"></span><span class="ab-films__logo"><img src="assets/brands/kpmf.png" alt="KPMF" loading="lazy"></span><span class="ab-films__logo"><img src="assets/brands/3m.svg" alt="3M" loading="lazy"></span><span class="ab-films__logo"><img src="assets/brands/avery-dennison.svg" alt="Avery Dennison" loading="lazy"></span><span class="ab-films__logo"><img src="assets/brands/hexis.svg" alt="Hexis" loading="lazy"></span><span class="ab-films__logo"><img src="assets/brands/kpmf.png" alt="KPMF" loading="lazy"></span></div>
+          <div class="marquee__track" aria-hidden="true"><span class="ab-films__logo"><img src="assets/brands/3m.svg" alt="3M" loading="lazy"></span><span class="ab-films__logo"><img src="assets/brands/avery-dennison.svg" alt="Avery Dennison" loading="lazy"></span><span class="ab-films__logo"><img src="assets/brands/hexis.svg" alt="Hexis" loading="lazy"></span><span class="ab-films__logo"><img src="assets/brands/kpmf.png" alt="KPMF" loading="lazy"></span><span class="ab-films__logo"><img src="assets/brands/3m.svg" alt="3M" loading="lazy"></span><span class="ab-films__logo"><img src="assets/brands/avery-dennison.svg" alt="Avery Dennison" loading="lazy"></span><span class="ab-films__logo"><img src="assets/brands/hexis.svg" alt="Hexis" loading="lazy"></span><span class="ab-films__logo"><img src="assets/brands/kpmf.png" alt="KPMF" loading="lazy"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 story + founder -->
+    <section class="vsec" id="founder" aria-labelledby="fdH">
+      <div class="wrap fd">
+        <div>
+          <span class="label"><span class="n">03</span> / The studio &amp; the mission</span>
+          <h2 class="vt vt--s" id="fdH" data-split>Welcome to the new age of <span class="serif-o">vehicle protection.</span></h2>
+          <div class="fd__cols" data-stagger>
+            <div><h3>The studio</h3><p>Panels come off when the job needs it. Film is wrapped around edges instead of trimmed short. Nothing leaves before it passes a final inspection under the lights.</p></div>
+            <div><h3>The mission</h3><p>To preserve every vehicle in pristine condition: honest quotes, live updates while your car is with us, a courtesy car with no deposit and a 1-year warranty.</p></div>
+          </div>
+          <div class="fd__stats" data-stagger>
+            <div class="fd__stat glass"><b><span data-count="1">0</span><small>yr</small></b><span>Warranty on every service</span></div>
+            <div class="fd__stat glass"><b><span data-count="3">0</span></b><span>Dealer partners in Durban</span></div>
+            <div class="fd__stat glass"><b>R<span data-count="0">0</span></b><span>Deposit on a courtesy car</span></div>
+            <div class="fd__stat glass"><b><span id="caseCount" data-count="17">0</span></b><span>Projects and counting</span></div>
+          </div>
+        </div>
+        <figure class="fq glass" style="margin:0" data-reveal>
+          <span class="fq__mark" aria-hidden="true">&ldquo;</span>
+          <span class="label"><span class="n">—</span> Founder &amp; Managing Director</span>
+          <blockquote><p>Protection should be invisible. The care that goes into it <em>shouldn't be.</em> Every car here is treated as if it were leaving my own garage.</p></blockquote>
+          <figcaption><span class="fq__mn" aria-hidden="true"><span class="gauge" id="founderGauge"></span><span>MN</span></span><span><b>Matthew Nzimande</b><small>Founder &amp; MD, Argentum Bespoke Motorworks</small></span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 04 values -->
+    <section class="vsec" id="values" aria-labelledby="vlH">
+      <div class="wrap">
+        <div class="in__head">
+          <div><span class="label"><span class="n">04</span> / Values</span><h2 class="vt vt--s" id="vlH" data-split>Four words we <span class="serif-o">work by.</span></h2></div>
+          <p class="maxw-s" data-reveal>They decide every job, from a glass coating to a full-body film.</p>
+        </div>
+        <div class="vl__grid" data-stagger>
+          <article class="vl__p" tabindex="0"><img src="assets/photo/brake-system.jpg" alt="" loading="lazy"><span class="vl__k">01</span><div class="vl__g vglass vglass--dark"><h3>Precision<i>.</i></h3><p><span>Paint depth readings before a pad touches the car. Film cut to the panel, edges wrapped, gaps checked under inspection lights.</span></p></div></article>
+          <article class="vl__p" tabindex="0"><img src="assets/photo/porsche-rain.jpg" alt="" loading="lazy"><span class="vl__k">02</span><div class="vl__g vglass vglass--dark"><h3>Patience<i>.</i></h3><p><span>Coatings get their curing time. Film gets its settle time. We give you an honest hand-back date and keep it.</span></p></div></article>
+          <article class="vl__p" tabindex="0"><img src="assets/photo/beading-red.jpg" alt="" loading="lazy"><span class="vl__k">03</span><div class="vl__g vglass vglass--dark"><h3>Protection<i>.</i></h3><p><span>Self-healing film where the road hits hardest, hard ceramic everywhere else, and a warranty that backs both for a year.</span></p></div></article>
+          <article class="vl__p" tabindex="0"><img src="assets/photo/headlight-halo.jpg" alt="" loading="lazy"><span class="vl__k">04</span><div class="vl__g vglass vglass--dark"><h3>Pride<i>.</i></h3><p><span>Every car is photographed at every stage. If we would not put our name on it, it does not leave the studio.</span></p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 inside the studio -->
+    <section class="vsec" id="inside" aria-labelledby="inH">
+      <div class="wrap">
+        <div class="in__head">
+          <div><span class="label"><span class="n">05</span> / Inside the studio</span><h2 class="vt vt--s" id="inH" data-split>Built for the <span class="serif-o">slow work.</span></h2></div>
+          <p class="maxw-s" data-reveal>Six habits that decide how a car leaves here. None of them are quick, and none of them are skipped.</p>
+        </div>
+        <ol class="in__steps" aria-label="How we work, in six steps" data-stagger><li class="in__step"><span class="in__num">01</span><div><small>01 · Light</small><h3>Inspection lighting</h3><p>Every panel is checked under bright, even light before a hand touches the car, and again before it leaves.</p></div></li><li class="in__step"><span class="in__num">02</span><div><small>02 · Measure</small><h3>Paint depth readings</h3><p>A gauge tells us exactly how much clear coat there is to work with, so correction never takes more than it should.</p></div></li><li class="in__step"><span class="in__num">03</span><div><small>03 · Strip</small><h3>Hardware removal</h3><p>Bumpers, badges and trim come off wherever that lets film wrap the edge instead of stopping short of it.</p></div></li><li class="in__step"><span class="in__num">04</span><div><small>04 · Protect</small><h3>Film, by hand</h3><p>Cut to the panel, laid wet, squeegeed by hand and tucked around every edge. No pre-cut kits trimmed on the paint.</p></div></li><li class="in__step"><span class="in__num">05</span><div><small>05 · Cure</small><h3>Coatings, given time</h3><p>Ceramic gets its full curing window in a controlled bay before the car goes anywhere near the road.</p></div></li><li class="in__step"><span class="in__num">06</span><div><small>06 · Record</small><h3>Stage photographs</h3><p>Your car is photographed at each stage and posted to My Garage, so you watch the work happen.</p></div></li></ol>
+        <div class="in__partners" data-reveal>
+          <div><span class="label"><span class="n">—</span> Dealer partners</span><a class="link-u" href="trusted-by.html" style="display:inline-flex;min-height:44px;align-items:center;margin-top:6px">See the dealer work</a></div>
+          <ul aria-label="Dealer partners"><li>BMW <em>Umhlanga</em></li><li>BMW <em>Durban South</em></li><li>Lexus <em>Umhlanga</em></li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- your visit -->
+    <section class="vsec ab-visit" id="visit" aria-labelledby="vsH">
+      <div class="wrap">
+        <div class="in__head">
+          <div><span class="label"><span class="n">06</span> / Your visit</span><h2 class="vt vt--s" id="vsH" data-split>What a day with us <span class="serif-o">looks like.</span></h2></div>
+          <p class="maxw-s" data-reveal>Three moments, no surprises. Everything in between shows up in My Garage as it happens.</p>
+        </div>
+        <ol class="ab-visit__grid" data-stagger>
+          <li class="ab-visit__card glass"><span class="ab-visit__n">01</span><h3>Drop-off</h3><p>A walk-around together, photographs of every panel, keys handed over. If you reserved a courtesy car it is washed and waiting, with no deposit.</p><small>About 20 minutes</small></li>
+          <li class="ab-visit__card glass"><span class="ab-visit__n">02</span><h3>While it is with us</h3><p>Each stage is photographed and posted to your Live Build Tracker, with a WhatsApp note when something worth seeing happens. The hand-back date we give you is the one we keep.</p><small>Live in My Garage</small></li>
+          <li class="ab-visit__card glass"><span class="ab-visit__n">03</span><h3>Hand-back</h3><p>We inspect the car with you under the studio lights, hand over the care kit and aftercare guide, and register the 1-year warranty before you drive away.</p><small>Under the lights, with you</small></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 06 warranty -->
+    <section class="vframe-sec" id="warranty" aria-labelledby="wpH">
+      <div class="vframe wp">
+        <img class="vframe__bg" src="assets/photo/porsche-tail.jpg" alt="" loading="lazy">
+        <div>
+          <span class="label"><span class="n" style="color:#FF6A1F">07</span> / Warranty promise</span>
+          <div class="wp__big" aria-hidden="true">1<span>year.</span></div>
+        </div>
+        <div class="wp__card vglass vglass--dark" data-reveal>
+          <h2 id="wpH">On every service. No exceptions.</h2>
+          <div class="wp__chips"><span class="gtag gtag--sm">PPF</span><span class="gtag gtag--sm">Ceramic</span><span class="gtag gtag--sm">Correction</span><span class="gtag gtag--sm">Wraps</span><span class="gtag gtag--sm">Glass &amp; interior</span></div>
+          <p>Each comes with a 1-year warranty, and your certificate lives in My Garage with its expiry date.</p>
+          <a class="btn btn--light magnetic" href="warranty-aftercare.html">Warranty &amp; aftercare <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 milestones -->
+    <section class="vsec ms" id="milestones" aria-labelledby="msH">
+      <div class="wrap">
+        <span class="label"><span class="n">08</span> / Milestones</span>
+        <h2 class="vt vt--s" id="msH" data-split>The road <span class="serif-o">so far.</span></h2>
+      </div>
+      <div class="ms__vp" id="msVp">
+        <div class="ms__track" id="msTrack"><div class="ms__line" aria-hidden="true"><i></i></div><ol class="ms__list">
+          <li class="ms__it"><div class="ms__card glass"><small>Chapter 01</small><h3>The studio opens</h3><p>Unit 11, 83 Intersite Avenue, Flamingo Business Park. Durban gets a dedicated protection studio.</p></div></li>
+          <li class="ms__it"><div class="ms__card glass"><small>Chapter 02</small><h3>Everything under one roof</h3><p>PPF, ceramic coatings, paint correction, vinyl wraps and finishing touches, all done in-house.</p></div></li>
+          <li class="ms__it"><div class="ms__card glass"><small>Chapter 03</small><h3>BMW Umhlanga</h3><p>A dealer partnership begins, including full-body film on the all-new BMW X3.</p></div></li>
+          <li class="ms__it"><div class="ms__card glass"><small>Chapter 04</small><h3>BMW Durban South</h3><p>Decontamination, paint correction and ceramic for dealer stock, including a 2024 BMW X1.</p></div></li>
+          <li class="ms__it"><div class="ms__card glass"><small>Chapter 05</small><h3>Lexus Umhlanga</h3><p>Ceramic coatings for Lexus Umhlanga join the list of dealer work.</p></div></li>
+          <li class="ms__it"><div class="ms__card glass"><small>Chapter 06</small><h3>A warranty on everything</h3><p>Every service, from glass coating to full-body PPF, backed for twelve months.</p></div></li>
+          <li class="ms__it"><div class="ms__card glass"><small>Chapter 07</small><h3>The courtesy fleet</h3><p>Courtesy cars while yours is in the studio, with no deposit required.</p></div></li>
+          <li class="ms__it ms__it--now"><div class="ms__card glass"><small>Today</small><h3>Ready for <span class="serif-o">your car.</span></h3><p>Live build tracking, an AI concierge and a studio ready when you are.</p><a class="btn btn--primary btn--sm magnetic" href="reserve.html" data-cursor="BOOK">Reserve your slot</a></div></li>
+        </ol></div>
+      </div>
+      <p class="ms__hint">Swipe to follow the timeline</p>
+    </section>
+
+    <!-- 09 reviews band -->
+    <section class="grv" aria-labelledby="grvH">
+      <div class="wrap">
+        <div class="grv__band">
+          <div class="grv__copy">
+            <span class="grv__lab"><span class="n">09</span> / Reviews</span>
+            <h2 id="grvH">Hear it from <span class="serif-o">our clients.</span></h2>
+            <p>Read what Durban drivers say about their time in the studio, or share your own experience on Google.</p>
+          </div>
+          <div class="grv__btns">
+            <a class="btn grv__btn grv__btn--solid" href="https://www.google.com/search?q=Argentum+Bespoke+Motorworks+Durban+reviews" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M21.35 11.1H12v2.98h5.35c-.23 1.4-1.66 4.1-5.35 4.1-3.22 0-5.85-2.67-5.85-5.96S8.78 6.26 12 6.26c1.83 0 3.06.78 3.76 1.45l2.56-2.47C16.68 3.7 14.55 2.8 12 2.8 6.92 2.8 2.8 6.92 2.8 12s4.12 9.2 9.2 9.2c5.31 0 8.83-3.73 8.83-8.99 0-.6-.07-1.06-.15-1.51z"/></svg>
+              See our Google reviews</a>
+            <a class="btn grv__btn grv__btn--ghost" href="https://www.google.com/search?q=Argentum+Bespoke+Motorworks+Durban+write+a+review" target="_blank" rel="noopener">Leave a review</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 closing -->
+    <section class="vframe-sec" aria-labelledby="cxH">
+      <div class="vframe cx">
+        <img class="vframe__bg" src="assets/photo/garage-porsche.jpg" alt="" loading="lazy">
+        <span class="label"><span class="n" style="color:#FF6A1F">10</span> / Visit</span>
+        <h2 id="cxH" data-split>Come and see the studio <span class="serif-o">in person.</span></h2>
+        <p>Ready to give your vehicle some love? Book a slot online or ask the Concierge anything first.</p>
+        <div class="cx__btns"><a class="btn btn--light btn--lg magnetic" href="contact.html">Visit the studio</a><button class="btn btn--primary btn--lg magnetic" type="button" data-open-concierge>Ask the Concierge</button></div>
+        <span class="gtag cx__addr"><i></i>83 Intersite Avenue, Unit 11, Flamingo Business Park, Durban</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/js/data.js?v=1795898083"></script>
+  <script src="assets/js/store.js?v=1795898083"></script>
+  <script src="assets/js/core.js?v=1795898083"></script>
+  <script src="assets/js/concierge.js?v=1795898083"></script>
+  <script src="assets/js/pages/kit.js?v=1795898083"></script>
+  <script src="assets/js/pages/studio.js?v=1795898083"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+/* ==========================================================================
+   ARGENTUM — V2 "Glass Studio" layer for inner pages.
+   Shared framed hero, glass tags/panels and one-screen sections.
+   Loaded after app.css (+ page css). Uses app.css tokens only.
+   ========================================================================== */
+
+/* ---------- framed hero (mirrors the homepage .hx__frame) ---------- */
+.vh { position: relative; padding: calc(var(--bar-h) + 12px) 12px 0; }
+.vh__frame { position: relative; height: calc(100svh - var(--bar-h) - 24px); min-height: 600px; max-height: 1100px; border-radius: 34px; overflow: hidden; isolation: isolate;
+  border: 1px solid rgba(255,255,255,.12); background: #050505; color: #fff; display: flex; flex-direction: column; justify-content: flex-end;
+  padding: calc(var(--header-h) + 40px) clamp(20px, 4vw, 56px) clamp(24px, 3.4vw, 44px); }
+.vh--short .vh__frame { height: auto; min-height: min(78svh, 760px); }
+.vh__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -3; animation: vhIn 2.6s var(--ease) both; }
+@keyframes vhIn { from { transform: scale(1.08); } to { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .vh__img { animation: none; } }
+.vh__img--mono { filter: grayscale(1) contrast(1.1) brightness(.7); }
+.vh__img--dark { filter: brightness(.62) saturate(.85); }
+.vh__veil { position: absolute; inset: 0; z-index: -2; pointer-events: none;
+  background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.05) 32%, rgba(0,0,0,.15) 55%, rgba(0,0,0,.85) 100%), radial-gradient(70% 50% at 50% 100%, rgba(255,78,0,.16), transparent 70%); }
+.vh__light { position: absolute; z-index: -1; top: 0; left: 18%; right: 18%; height: 30%; pointer-events: none; background: radial-gradient(60% 100% at 50% 0%, rgba(255,255,255,.2), transparent 70%); mix-blend-mode: screen; }
+.vh .crumbs { position: absolute; top: calc(var(--header-h) + 14px); left: clamp(20px, 4vw, 56px); color: rgba(255,255,255,.7); margin: 0; }
+.vh .crumbs a, .vh .crumbs span { color: rgba(255,255,255,.75); }
+.vh .label { color: rgba(255,255,255,.82); }
+.vh__title { font-family: var(--font-display); font-stretch: 125%; font-weight: 200; color: #fff; font-size: clamp(44px, 8.6vw, 156px); line-height: .9; letter-spacing: -.045em; margin: 18px 0 0; text-wrap: balance; }
+.vh__title .serif, .vh__title .serif-o { display: inline-block; font-size: 1.04em; }
+.vh__title .serif { color: #fff; }
+.vh__row { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px 40px; flex-wrap: wrap; margin-top: clamp(20px, 3vw, 36px); }
+.vh__lead { max-width: 460px; color: rgba(255,255,255,.8); font-size: 16px; margin: 0; }
+.vh__ctas { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+.vh__pills { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+@media (max-width: 760px) {
+  .vh__frame { border-radius: 26px; min-height: 560px; padding-top: calc(var(--header-h) + 56px); }
+  .vh__pills { justify-content: flex-start; }
+}
+
+/* ---------- glass pill / tag / panel ---------- */
+.gtag { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 8px 15px; border-radius: 999px; font-size: 12px; letter-spacing: .04em; line-height: 1.2; color: #fff;
+  background: linear-gradient(135deg, rgba(255,255,255,.16), rgba(255,255,255,.04)); border: 1px solid rgba(255,255,255,.2);
+  -webkit-backdrop-filter: blur(16px) saturate(160%); backdrop-filter: blur(16px) saturate(160%); box-shadow: inset 0 1px 0 rgba(255,255,255,.22); }
+.gtag b { font-weight: 600; } .gtag i { width: 6px; height: 6px; border-radius: 50%; background: #FF6A1F; box-shadow: 0 0 10px #FF6A1F; flex: 0 0 6px; }
+.gtag--sm { min-height: 28px; padding: 5px 11px; font-size: 11px; }
+.gtag--illus { position: absolute; z-index: 3; left: 14px; top: 14px; min-height: 26px; padding: 4px 11px; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; }
+.vglass { border-radius: 24px; background: var(--glass-bg); border: 1px solid var(--glass-brd); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: var(--glass-hi), var(--glass-shadow); }
+.vglass--dark { color: rgba(255,255,255,.82); background: linear-gradient(135deg, rgba(255,255,255,.14), rgba(255,255,255,.03)); border-color: rgba(255,255,255,.18); box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 30px 70px -30px rgba(0,0,0,.7); }
+.vglass--dark h2, .vglass--dark h3, .vglass--dark b { color: #fff; }
+
+/* ---------- one-screen section ---------- */
+.vsec { min-height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-block: clamp(72px, 9vh, 110px); position: relative; }
+.vsec--auto { min-height: 0; }
+.vframe { position: relative; margin: 0 12px; border-radius: 34px; overflow: hidden; isolation: isolate; color: #fff; }
+.vframe > img.vframe__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; filter: brightness(.5); }
+.vframe::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgba(0,0,0,.75), rgba(0,0,0,.1) 60%); pointer-events: none; }
+@media (max-width: 760px) { .vframe { border-radius: 26px; } }
+
+/* thin display headings for sections */
+.vt { font-family: var(--font-display); font-stretch: 125%; font-weight: 200; font-size: clamp(38px, 5.6vw, 96px); line-height: .94; letter-spacing: -.04em; color: var(--head); margin: 16px 0 0; text-wrap: balance; }
+.vt--s { font-size: clamp(32px, 4vw, 64px); }
+
+/* photo frame with honest tag */
+.vpic { position: relative; border-radius: 28px; overflow: hidden; isolation: isolate; background: #0b0b0b; }
+.vpic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* phones: keep content clear of the floating bottom nav (core.js .mnav, ≤760px) */
+@media (max-width: 760px) {
+  .vh__frame { padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
+  .vsec { padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
+}
+
+/* hero price panel (service pages) */
+.vhp { display: grid; gap: 6px; padding: 18px 22px; border-radius: 22px; min-width: 220px; }
+.vhp small { font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.vhp b { font-family: var(--font-display); font-stretch: 125%; font-weight: 200; font-size: clamp(34px, 3.4vw, 54px); line-height: 1; letter-spacing: -.04em; color: #fff; font-variant-numeric: tabular-nums; }
+.vhp span { font-size: 12.5px; color: rgba(255,255,255,.7); }
+.vh__side { display: grid; gap: 12px; justify-items: end; }
+.vh__side .btn { justify-self: stretch; }
+@media (max-width: 760px) { .vh__side { justify-items: stretch; width: 100%; } .vhp { padding: 14px 18px; } .vhp b { font-size: 34px; } .vh__row { gap: 16px; } }
+@media (max-height: 760px) and (max-width: 760px) { .vh__lead { font-size: 14.5px; } .vh .vh__pills { display: none; } }
+
+/* V2: thin display type wins over leftover V1 page weights */
+:root main :is(h1, h2, h3, .display, .h1, .h2, .h3, .num-xl) { font-weight: 300; }
+:root main :is(h1, .display) { font-weight: 200; }
+
+/* ---------- framed dark hero applied to an existing page header (.vfh) ----------
+   Keeps the page's own hero markup; re-tokens everything inside as dark glass so it
+   reads the same in both themes, like the homepage hero. */
+.vfh { position: relative; isolation: isolate; overflow: hidden; margin: calc(var(--bar-h) + 12px) 12px 0; border-radius: 34px; border: 1px solid rgba(255,255,255,.12);
+  min-height: calc(100svh - var(--bar-h) - 24px); display: flex; flex-direction: column; justify-content: center;
+  padding-top: calc(var(--header-h) + 36px) !important; padding-bottom: clamp(28px, 5vh, 56px) !important;
+  background: #050505; color: #fff;
+  --bg: #050505; --panel: #0d0d0d; --card: rgba(255,255,255,.05); --card-2: rgba(255,255,255,.08); --head: #fff; --text: rgba(255,255,255,.78); --muted: rgba(255,255,255,.58);
+  --line: rgba(255,255,255,.12); --line-2: rgba(255,255,255,.22); --invert: #0A0A0A; --orange-ink: #FF6A1F;
+  --glass-bg: linear-gradient(135deg, rgba(255,255,255,.12), rgba(255,255,255,.03)); --glass-brd: rgba(255,255,255,.16); --glass-hi: inset 0 1px 0 rgba(255,255,255,.18); }
+.vfh--short { min-height: min(74svh, 720px); }
+.vfh > .vfh__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; filter: brightness(.42) saturate(.8); animation: vhIn 2.6s var(--ease) both; }
+.vfh > .vfh__veil { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(0,0,0,.5), rgba(0,0,0,.1) 35%, rgba(0,0,0,.75)), radial-gradient(70% 50% at 50% 100%, rgba(255,78,0,.14), transparent 70%); }
+.vfh h1 { font-family: var(--font-display); font-stretch: 125%; font-weight: 200 !important; letter-spacing: -.045em; color: #fff; }
+.vfh .btn:not(.btn--primary) { color: #fff; }
+.vfh .crumbs, .vfh .crumbs a { color: rgba(255,255,255,.72); }
+@media (max-width: 760px) { .vfh { border-radius: 26px; padding-bottom: calc(92px + env(safe-area-inset-bottom)) !important; } }
+@media (prefers-reduced-motion: reduce) { .vfh > .vfh__bg { animation: none; } }
+@media (max-width: 760px) {
+  .vfh .lead { font-size: 16px; }
+  .vfh .fl-show, .vfh .cert, .vfh [data-reveal]:has(> .cert), .vfh aside { display: none !important; }
+}
+
+/* open accordion items use negative side margins in app.css; keep them inside the gutter on phones */
+@media (max-width: 760px) { .acc__item.is-open { margin-inline: 0; padding-inline: 14px; } }
+
+/* ==========================================================================
+   LIGHT THEME (default) — every inner section follows the theme.
+   Dark theme keeps the cinematic dark frames above; light theme turns the
+   same markup into a light studio frame: photo stays a photo, a soft
+   off-white scrim carries the text, glass goes white, type goes #0A0A0A.
+   ========================================================================== */
+:root[data-theme="light"] {
+  --studio: radial-gradient(90% 80% at 60% 35%, #ffffff 0%, #f3f3f1 55%, #e7e7e3 100%);
+  --scrim-rgb: 243, 243, 241;
+}
+
+/* framed hero (.vh) */
+:root[data-theme="light"] .vh__frame { background: var(--studio); color: #0A0A0A; border-color: rgba(255,255,255,.95);
+  box-shadow: inset 0 1px 0 #fff, 0 40px 90px -50px rgba(20,20,20,.35); }
+:root[data-theme="light"] .vh__img--mono { filter: grayscale(1) contrast(1.04) brightness(1.04); }
+:root[data-theme="light"] .vh__img--dark { filter: saturate(.9) brightness(1.02); }
+:root[data-theme="light"] .vh__veil { background:
+  linear-gradient(180deg, rgba(var(--scrim-rgb), .82) 0%, rgba(var(--scrim-rgb), 0) 24%, rgba(var(--scrim-rgb), 0) 36%, rgba(var(--scrim-rgb), .8) 64%, rgba(var(--scrim-rgb), .97) 100%),
+  linear-gradient(90deg, rgba(var(--scrim-rgb), .78) 0%, rgba(var(--scrim-rgb), .35) 42%, rgba(var(--scrim-rgb), 0) 68%),
+  radial-gradient(70% 50% at 50% 100%, rgba(255,78,0,.08), transparent 70%); }
+:root[data-theme="light"] .vh__light { display: none; }
+:root[data-theme="light"] .vh .crumbs, :root[data-theme="light"] .vh .crumbs a { color: rgba(10,10,10,.62); }
+:root[data-theme="light"] .vh .crumbs span { color: var(--orange-ink); }
+:root[data-theme="light"] .vh .label { color: rgba(10,10,10,.7); }
+:root[data-theme="light"] .vh__title, :root[data-theme="light"] .vh__title .serif { color: #0A0A0A; }
+:root[data-theme="light"] .vh__lead { color: rgba(10,10,10,.74); }
+@media (max-width: 760px) {
+  :root[data-theme="light"] .vh__veil { background:
+    linear-gradient(180deg, rgba(var(--scrim-rgb), .85) 0%, rgba(var(--scrim-rgb), .1) 22%, rgba(var(--scrim-rgb), .55) 40%, rgba(var(--scrim-rgb), .93) 58%, rgba(var(--scrim-rgb), .98) 100%); }
+}
+
+/* glass tags + panels */
+:root[data-theme="light"] .gtag { color: #0A0A0A; background: linear-gradient(135deg, rgba(255,255,255,.92), rgba(255,255,255,.6)); border-color: rgba(255,255,255,.95);
+  box-shadow: inset 0 1px 0 #fff, 0 10px 24px -14px rgba(20,20,20,.3); }
+:root[data-theme="light"] .vglass--dark { color: var(--text); background: var(--glass-bg); border-color: var(--glass-brd); box-shadow: var(--glass-hi), var(--glass-shadow); }
+:root[data-theme="light"] .vglass--dark h2, :root[data-theme="light"] .vglass--dark h3, :root[data-theme="light"] .vglass--dark b { color: #0A0A0A; }
+:root[data-theme="light"] .vhp small { color: rgba(10,10,10,.6); }
+:root[data-theme="light"] .vhp b { color: #0A0A0A; }
+:root[data-theme="light"] .vhp span { color: rgba(10,10,10,.66); }
+
+/* photo frames with text on them (.vframe) */
+:root[data-theme="light"] .vframe { color: #0A0A0A; background: var(--studio); border: 1px solid rgba(255,255,255,.95); }
+:root[data-theme="light"] .vframe > img.vframe__bg { filter: saturate(.9); }
+:root[data-theme="light"] .vframe::after { background: linear-gradient(0deg, rgba(var(--scrim-rgb), .95), rgba(var(--scrim-rgb), .55) 55%, rgba(var(--scrim-rgb), .15)); }
+:root[data-theme="light"] .vpic { background: var(--panel); }
+
+/* page-header hero (.vfh): drop the forced-dark tokens, use the light ones */
+:root[data-theme="light"] .vfh { background: var(--studio); color: var(--head); border-color: rgba(255,255,255,.95);
+  box-shadow: inset 0 1px 0 #fff, 0 40px 90px -50px rgba(20,20,20,.35);
+  --bg: #f3f3f1; --panel: #ececea; --card: rgba(255,255,255,.6); --card-2: rgba(255,255,255,.75); --head: #0A0A0A; --text: #4d4d4d; --muted: #666;
+  --line: rgba(10,10,10,.1); --line-2: rgba(10,10,10,.18); --invert: #fff; --orange-ink: #D94200;
+  --glass-bg: linear-gradient(135deg, rgba(255,255,255,.88), rgba(255,255,255,.5)); --glass-brd: rgba(255,255,255,.95); --glass-hi: inset 0 1px 0 #fff, 0 12px 30px -18px rgba(20,20,20,.28); }
+:root[data-theme="light"] .vfh > .vfh__bg { filter: saturate(.85) brightness(1.03); }
+:root[data-theme="light"] .vfh > .vfh__veil { background:
+  linear-gradient(90deg, rgba(var(--scrim-rgb), .95) 0%, rgba(var(--scrim-rgb), .8) 45%, rgba(var(--scrim-rgb), .35) 100%),
+  linear-gradient(180deg, rgba(var(--scrim-rgb), .6), rgba(var(--scrim-rgb), 0) 30%, rgba(var(--scrim-rgb), .7)); }
+:root[data-theme="light"] .vfh h1 { color: #0A0A0A; }
+:root[data-theme="light"] .vfh .btn:not(.btn--primary) { color: #0A0A0A; }
+:root[data-theme="light"] .vfh .crumbs, :root[data-theme="light"] .vfh .crumbs a { color: rgba(10,10,10,.62); }
+:root[data-theme="light"] .vfh .crumbs span { color: var(--orange-ink); }
+@media (max-width: 760px) {
+  :root[data-theme="light"] .vfh > .vfh__veil { background: linear-gradient(180deg, rgba(var(--scrim-rgb), .9), rgba(var(--scrim-rgb), .82) 50%, rgba(var(--scrim-rgb), .95)); }
+}
+
+/* white buttons need an edge on light frames */
+:root[data-theme="light"] .btn--light { border-color: rgba(10,10,10,.12); box-shadow: 0 10px 26px -16px rgba(20,20,20,.4); }
